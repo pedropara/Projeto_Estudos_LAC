@@ -92,6 +92,44 @@ Não é preciso ler lâmina de 100% dos hemogramas normais sem flags, mas **SEMP
 
 ---
 
+### Galeria Fotográfica Rápida — Série Branca (Fórmula Normal, Desvio e Alertas)
+
+| Fotomicrografia (100x) | Célula / Achado | Chaves Morfológicas na Lâmina |
+| :---: | :--- | :--- |
+| ![Neutrófilo Segmentado](assets/atlas/photos/hem_neutrophil_seg.jpg) | **Neutrófilo Segmentado** | 3 a 4 lóbulos unidos por **filamento fino**; granulação fina rósea. |
+| ![Neutrófilo Bastonete](assets/atlas/photos/hem_band_cell.jpg) | **Neutrófilo Bastonete** | Núcleo em **"C / ferradura"** sem estrangulamento filiforme (istmo $\ge 1/3$ do lóbulo). Desvio à esquerda! |
+| ![Granulações Tóxicas](assets/atlas/photos/hem_toxic_gran.jpg) | **Granulações Tóxicas** | Grânulos azurofílicos escuros grosseiros no citoplasma do neutrófilo (infecção bacteriana / sepse). |
+| ![Neutrófilo Hipersegmentado](assets/atlas/photos/hem_hyperseg.jpg) | **Neutrófilo Hipersegmentado** | $\ge 6$ lóbulos nucleares (ou $\ge 5\%$ com 5 lóbulos) $\rightarrow$ **Anemia Megaloblástica (B12/Folato)**. |
+| ![Eosinófilo](assets/atlas/photos/hem_eosinophil.jpg) | **Eosinófilo** | Núcleo **bilobulado** + grânulos esféricos grandes **vermelho-alaranjados** (parasitoses / alergias). |
+| ![Basófilo](assets/atlas/photos/hem_basophil.jpg) | **Basófilo** | Grânulos grosseiros **roxo-escuros/pretos cobrindo o núcleo** (se elevado com desvio escalonado: pensar em LMC!). |
+| ![Monócito](assets/atlas/photos/hem_monocyte.jpg) | **Monócito** | Maior leucócito; núcleo **reniforme/dobrado**, citoplasma **azul-acinzentado** com pequenos vacúolos. |
+| ![Linfócito Maduro](assets/atlas/photos/hem_lymphocyte.jpg) | **Linfócito Típico Maduro** | Pequeno, cromatina condensada e fino halo de citoplasma **azul-claro** *(predomina em crianças $< 5$ anos!)*. |
+| ![Linfócito Reativo](assets/atlas/photos/hem_reactive_lymph.jpg) | **Linfócito Reativo** | Grande, pleomórfico, borda basofílica que **abraça/molda as hemácias vizinhas** *(Dengue / viroses!)*. |
+| ![Mieloblasto com Bastonete de Auer](assets/atlas/photos/hem_blast_auer.jpg) | **Blasto com Bastonete de Auer** | **VALOR CRÍTICO!** Cromatina fina rendada, **nucléolos** visíveis + bastão vermelho-azurofílico (**LMA**). |
+
+---
+
+### Galeria Fotográfica Rápida — Série Vermelha e Hemoparasitas
+
+| Fotomicrografia (100x) | Achado Eritrocitário / Parasita | Significado Clínico Direto |
+| :---: | :--- | :--- |
+| ![Eliptócito em charuto](assets/atlas/photos/hem_elliptocyte.jpg) | **Eliptócito / Célula em Charuto** | Pontas **arredondadas** + hipocromia $\rightarrow$ muito comum na **Anemia Ferropriva**! |
+| ![Drepanócitos](assets/atlas/photos/hem_sickle.jpg) | **Drepanócitos (Em Foice)** | Meia-lua com **pontas afiladas rígidas** $\rightarrow$ **Anemia Falciforme**. |
+| ![Esquizócitos](assets/atlas/photos/hem_schistocyte.jpg) | **Esquizócitos (Fragmentos)** | Capacetes e triângulos cortados sem halo $\rightarrow$ **PTT, SHU, CIVD, Síndrome HELLP!** |
+| ![Codócitos](assets/atlas/photos/hem_target.jpg) | **Codócitos (Em Alvo)** | Centro corado em alvo $\rightarrow$ **Traço Talassêmico**, HbC, hepatopatias. |
+| ![Esferócitos](assets/atlas/photos/hem_spherocyte.jpg) | **Esferócitos** | Pequenos, redondos, densos, **sem halo central** ($\text{CHCM} > 36$) $\rightarrow$ Esferocitose / AHAI. |
+| ![Dacriócitos](assets/atlas/photos/hem_dacrocyte.jpg) | **Dacriócitos (Em Lágrima)** | Caudas em direções variadas $\rightarrow$ **Mielofibrose** / infiltração medular. |
+| ![Acantócitos](assets/atlas/photos/hem_acanthocyte.jpg) | **Acantócitos** | Espículas **irregulares** em clava sem halo central $\rightarrow$ Cirrose grave / pós-esplenectomia. |
+| ![Pontilhado Basófilo](assets/atlas/photos/hem_stippling.jpg) | **Pontilhado Basófilo** | Pontinhos azul-escuros **dentro** da hemácia $\rightarrow$ **Traço $\beta$-Talassêmico** / Intoxicação por Chumbo. |
+| ![Howell-Jolly](assets/atlas/photos/hem_howell_jolly.jpg) | **Corpúsculo de Howell-Jolly** | Esfera única roxo-escura periférica (sem halo branco) $\rightarrow$ **Esplenectomia / Asplenia falciforme**. |
+| ![Eritroblastos](assets/atlas/photos/hem_nrbc.jpg) | **Eritroblastos (NRBC)** | Núcleo "pingo de nanquim" + citoplasma róseo $\rightarrow$ **Corrigir leucometria se $\ge 5/100$ WBC!** |
+| ![Reticulócitos](assets/atlas/photos/hem_reticulocyte.jpg) | **Reticulócitos (Supravital)** | Rede azul de RNA ribossômico (Azul de Cresil Brilhante) $\rightarrow$ avalia resposta medular! |
+| ![Rouleaux](assets/atlas/photos/hem_rouleaux.jpg) | **Rouleaux ("Pilha de Moedas")** | Empilhamento organizado + VHS alto $\rightarrow$ investigar **Mieloma Múltiplo**! |
+| ![Plasmodium vivax](assets/atlas/photos/hem_malaria_vivax.jpg) | ***Plasmodium vivax* (Malária)** | **CRÍTICO!** Hemácia aumentada + grânulos de Schüffner + trofozoítos ameboides/gametócitos. |
+| ![Plasmodium falciparum](assets/atlas/photos/hem_malaria_falcip.jpg) | ***Plasmodium falciparum*** | **EMERGÊNCIA!** Hemácia tamanho normal com múltiplos anéis delicados ("fone de ouvido") / gametócito em banana. |
+
+---
+
 ## 5. VHS e Coagulação Básica (TP/INR e TTPa)
 
 ### A. VHS (Velocidade de Hemossedimentação — Método de Westergren)

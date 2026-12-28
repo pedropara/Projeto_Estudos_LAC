@@ -310,8 +310,20 @@
   });
   if (activeModulo) openModulo(activeModulo);
 
-  // Links internos entre arquivos .md
+  // Links internos entre arquivos .md e Zoom ao clicar em qualquer figura dos módulos
   document.addEventListener("click", (e) => {
+    const mdImg = e.target.closest(".md-body img");
+    if (mdImg && modal) {
+      document.getElementById("dialogTitle").textContent = mdImg.alt || "Visualização Ampliada";
+      document.getElementById("dialogBody").innerHTML = `
+        <figure style="margin:0;text-align:center">
+          <img src="${escapeHtml(mdImg.getAttribute("src"))}" alt="${escapeHtml(mdImg.alt || "")}" style="max-inline-size:100%;max-block-size:72svh;border-radius:0.6rem;border:1px solid var(--border)">
+          <figcaption style="font-size:0.86rem;color:var(--muted);margin-top:0.6rem">${escapeHtml(mdImg.alt || "")}</figcaption>
+        </figure>
+      `;
+      modal.showModal();
+      return;
+    }
     const link = e.target.closest(".internal-md-link");
     if (!link) return;
     e.preventDefault();

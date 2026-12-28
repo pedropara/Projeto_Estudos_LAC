@@ -62,6 +62,30 @@ Antes de liberar qualquer EAS, cruze a tira com o sedimento. **Incoerências sem
   * **Colesterol:** Placas retangulares com canto chanfrado ("degrau") → Síndrome Nefrótica.
   * **Cristais Medicamentosos:** Sulfametoxazol (feixes assimétricos/leques), Aciclovir, Amoxicilina em altas doses, Indinavir.
 
+### Galeria Fotográfica — Sedimento Urinário (Células, Cilindros e Cristais)
+
+| Fotomicrografia (40x) | Elemento Urinário | Chaves Visuais, pH e Interpretação |
+| :---: | :--- | :--- |
+| ![Piúria e Bacteriúria](assets/atlas/photos/uri_pyuria_bact.jpg) | **Leucocitúria (Piúria) + Bacteriúria** | Numerosos piócitos granulosos + bacilos livres ao fundo $\rightarrow$ **ITU clássica**. |
+| ![Epitélio Escamoso](assets/atlas/photos/uri_squamous_epith.jpg) | **Células Epiteliais Escamosas** | Grandes, poligonais, núcleo central pequeno $\rightarrow$ se numerosas, indicam **contaminação vaginal/uretral**. |
+| ![Hemácias vs Leveduras](assets/atlas/photos/uri_fatty_cast.jpg) | **Hemácias vs. Leveduras (*Candida*)** | Hemácias redondas amareladas vs. leveduras refringentes com **brotamento** *(Ác. acético 2% lisa só hemácias!)*. |
+| ![Candida e Pseudo-hifas](assets/atlas/photos/uri_fungal_hyphae.jpg) | ***Candida* com Pseudo-Hifas + Piócitos** | Cadeias brotantes alongadas $\rightarrow$ checar **Glicosúria (Diabetes)**, sonda ou candidíase vaginal. |
+| ![Trichomonas vaginalis](assets/atlas/photos/uri_trichomonas.jpg) | ***Trichomonas vaginalis*** | Piriforme com flagelos e membrana ondulante *(só liberar se observar **motilidade ativa** a fresco!)*. |
+| ![Cilindro Hialino](assets/atlas/photos/uri_hyaline_cast.jpg) | **Cilindro Hialino** | Transparente de lados paralelos *(exige condensador baixo/pouca luz!)*. Até 0–2/campo (10x) pode ser fisiológico. |
+| ![Cilindro Granuloso](assets/atlas/photos/uri_granular_cast.jpg) | **Cilindro Granuloso** | Molde tubular preenchido por grânulos de degeneração celular $\rightarrow$ lesão parenquimatosa renal. |
+| ![Cilindro Leucocitário](assets/atlas/photos/uri_heme_cast.jpg) | **Cilindro Leucocitário / Celular** | Leucócitos dentro da matriz proteica $\rightarrow$ **Pielonefrite Aguda** (origem renal alta!). |
+| ![Cilindro Epitelial](assets/atlas/photos/uri_epithelial_cast.jpg) | **Cilindro Epitelial Tubular** | Células com núcleo único redondo dentro do cilindro $\rightarrow$ **Necrose Tubular Aguda (NTA)**. |
+| ![Corpos Ovais Gordurosos](assets/atlas/photos/uri_fat_bodies.jpg) | **Corpos Ovais Gordurosos** | Células repletas de gotículas lipídicas brilhantes $\rightarrow$ **Síndrome Nefrótica** (proteinúria maciça). |
+| ![Oxalato de Cálcio](assets/atlas/photos/uri_caox.jpg) | **Oxalato de Cálcio** | **pH Ácido/Neutro:** Octaedros em **"envelope de carta"** (dihidratado) e forma oval (monoidratado). |
+| ![Ácido Úrico](assets/atlas/photos/uri_uric.jpg) | **Cristais de Ácido Úrico** | **pH Ácido ($\le 5,5$):** Losangos, diamantes e rosetas de cor **amarelo-âmbar**. |
+| ![Urato Amorfo](assets/atlas/photos/uri_amorphous_urate.jpg) | **Uratos Amorfos** | **pH Ácido:** Grânulos amarelados (formam **sedimento rosa/tijolo** na geladeira; dissolvem a $60\text{ }^\circ\text{C}$). |
+| ![Cistina](assets/atlas/photos/uri_cystine.jpg) | **Cristais de Cistina (PATOLÓGICO!)** | **pH Ácido:** Placas **hexagonais perfeitas (6 lados) e INCOLORES** $\rightarrow$ **Cistinúria**! |
+| ![Colesterol](assets/atlas/photos/uri_cholesterol.jpg) | **Cristais de Colesterol (PATOLÓGICO!)** | Placas retangulares transparentes com **canto chanfrado ("degrau")** $\rightarrow$ **Síndrome Nefrótica**. |
+| ![Fosfato Triplo Estruvita](assets/atlas/photos/uri_struvite.jpg) | **Fosfato Triplo (Estruvita)** | **pH Alcalino ($\ge 7,5$):** Prismas 3D em **"tampa de caixão"** $\rightarrow$ ITU por bactéria **urease+** (*Proteus*). |
+| ![Fosfato Amorfo](assets/atlas/photos/uri_amorphous_phos.jpg) | **Fosfatos Amorfos** | **pH Alcalino:** Grânulos acinzentados (precipitado branco; dissolvem com ácido acético). |
+| ![Carbonato de Cálcio](assets/atlas/photos/uri_calcium_carb.jpg) | **Carbonato de Cálcio** | **pH Alcalino:** Pequenos halteres/esferas (efervescem liberando $\text{CO}_2$ com ácido). |
+| ![Biurato de Amônio](assets/atlas/photos/uri_biurate.jpg) | **Biurato de Amônio** | **pH Alcalino:** Esferas marrons com espículas (**"maçã espinhosa"** — comum em urina velha). |
+
 ---
 
 ## PARTE 2: Exame Parasitológico de Fezes (EPF) e Rotina Coprológica na UBS
@@ -110,6 +134,37 @@ Em laboratório municipal pequeno, a combinação de **Hoffman (HPJ) + Faust (ou
 * **Pelos vegetais (tricomas de plantas/feijão/quiabo):** Parecem larvas de *Strongyloides*, mas têm **parede celular vegetal refringente rígida, canal central reto vazio, uma ponta afiada e a outra quebrada/quadrada** (não têm esôfago nem cauda afilada orgânica!).
 * **Grãos de pólen:** Podem imitar ovos de *Taenia* ou *Ascaris*, mas são simétricos geométricos (triangulares/poros regulares).
 * **Gotículas de gordura / Bolhas de ar / Grãos de amido e células vegetais:** Não têm organização nuclear interna!
+
+### Galeria Fotográfica — Protozoários, Coccídios, Ovos e Larvas de Helmintos nas Fezes
+
+#### 1. Protozoários e Coccídios Intestinais
+| Fotomicrografia | Parasita | Chaves Diagnósticas Rápidas |
+| :---: | :--- | :--- |
+| ![Cisto Giardia](assets/atlas/photos/par_giardia.jpg) | **Cisto de *Giardia duodenalis*** | Oval ($8\text{–}12\text{ }\mu\text{m}$), **2 a 4 núcleos** polares + **axonema longitudinal**. |
+| ![Trofozoíto Giardia](assets/atlas/photos/par_giardia_troph.jpg) | **Trofozoíto de *Giardia duodenalis*** | Formato de **"pipa / coruja"** binucleada simétrica em fezes diarreicas frescas. |
+| ![Cisto E. histolytica/dispar](assets/atlas/photos/par_ehist.jpg) | **Cisto *E. histolytica / E. dispar*** | Esférico ($10\text{–}15\text{ }\mu\text{m}$), **1 a 4 núcleos (máx. 4!)** com **cariossoma CENTRAL**. |
+| ![Trofozoíto E. histolytica](assets/atlas/photos/par_ehist_troph.jpg) | **Trofozoíto de *E. histolytica*** | Cariossoma central + **eritrofagocitose** (fecha *E. histolytica* patogênica invasiva!). |
+| ![Cisto Entamoeba coli](assets/atlas/photos/par_ecoli.jpg) | **Cisto de *Entamoeba coli* (Comensal)** | Esférico maior ($15\text{–}25\text{ }\mu\text{m}$), **5 a 8 núcleos** + **cariossoma EXCÊNTRICO**. |
+| ![Cisto Iodamoeba](assets/atlas/photos/par_iodamoeba.jpg) | **Cisto de *Iodamoeba bütschlii* (Comensal)** | 1 núcleo + **enorme vacúolo de glicogênio** corado de marrom escuro pelo iodo! |
+| ![Blastocystis](assets/atlas/photos/par_blastocystis.jpg) | ***Blastocystis* spp.** | Grande corpo vacuolar central claro empurrando núcleos para um **anel periférico fino**. |
+| ![Balantidium coli](assets/atlas/photos/par_balantidium.jpg) | ***Balantidium coli*** | Protozoário **gigante ciliado** ($50\text{–}100\text{ }\mu\text{m}$) com **macronúcleo em feijão** (contato c/ suínos). |
+| ![Cryptosporidium](assets/atlas/photos/par_cryptosporidium.jpg) | ***Cryptosporidium* spp. (Ziehl Modificado)** | Oocistos pequenos ($4\text{–}6\text{ }\mu\text{m}$) ácido-resistentes **rosa-choque** em fundo azul! |
+| ![Cystoisospora belli](assets/atlas/photos/par_cystoisospora.jpg) | ***Cystoisospora (Isospora) belli*** | Oocisto elipsoide grande transparente (~$30\text{ }\mu\text{m}$) com 1–2 esporoblastos centrais. |
+
+#### 2. Helmintos Intestinais (Ovos e Larvas)
+| Fotomicrografia | Helmintos | Chaves Diagnósticas Rápidas |
+| :---: | :--- | :--- |
+| ![Ascaris Fértil](assets/atlas/photos/par_ascaris_fert.jpg) | **Ovo Fértil de *Ascaris lumbricoides*** | Castanho-dourado, **casca mamilonada grosseira** e célula-ovo redonda central. |
+| ![Ascaris Infértil](assets/atlas/photos/par_ascaris_infert.jpg) | **Ovo Infértil de *Ascaris lumbricoides*** | **Bem mais alongado** (~$90\text{ }\mu\text{m}$), interior cheio de grânulos refringentes amorfos *(só HPJ/sedimentação!)*. |
+| ![Trichuris trichiura](assets/atlas/photos/par_trichuris.jpg) | **Ovo de *Trichuris trichiura*** | Formato de **barril / limão** com **2 tampões mucoides polares** transparentes. |
+| ![Ancilostomídeo](assets/atlas/photos/par_hookworm.jpg) | **Ovo de Ancilostomídeo** | Oval, **casca única finíssima transparente** com 4 a 8 blastômeros. |
+| ![Strongyloides](assets/atlas/photos/par_strongyloides.jpg) | **Larva de *Strongyloides stercoralis*** | **Vestíbulo bucal CURTO + primórdio genital GRANDE** *(exige Rugai/Baermann em fezes frescas!)*. |
+| ![Enterobius vermicularis](assets/atlas/photos/par_enterobius.jpg) | **Ovo de *Enterobius vermicularis*** | Formato em **letra "D"** (um lado reto achatado e outro convexo), transparente c/ larva *(Fita gomada!)*. |
+| ![Taenia sp.](assets/atlas/photos/par_taenia.jpg) | **Ovo de *Taenia* sp.** | Esférico, parede espessa escura **estriada radialmente ("pneu")** + 6 acúleos internos. |
+| ![Hymenolepis nana](assets/atlas/photos/par_hnana.jpg) | **Ovo de *Hymenolepis nana*** | Pequeno (~$40\text{ }\mu\text{m}$), **incolor/transparente**, **COM filamentos polares** + 6 acúleos. |
+| ![Hymenolepis diminuta](assets/atlas/photos/par_hdiminuta.jpg) | **Ovo de *Hymenolepis diminuta*** | Grande (~$75\text{ }\mu\text{m}$), **amarelado**, 6 acúleos centrais e **SEM filamentos polares**! |
+| ![Schistosoma mansoni](assets/atlas/photos/par_schisto.jpg) | **Ovo de *Schistosoma mansoni*** | Grande (~$150\text{ }\mu\text{m}$), oval alongado com **espinho lateral** proeminente. |
+| ![Fasciola hepatica](assets/atlas/photos/par_fasciola.jpg) | **Ovo de *Fasciola hepatica*** | Gigante (~$140\text{ }\mu\text{m}$), elipsoide amarelo-dourado sem espinho e com **opérculo polar ("tampinha")**. |
 
 ---
 

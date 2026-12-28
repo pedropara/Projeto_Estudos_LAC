@@ -254,5 +254,325 @@
     "artist": "Wikimedia Commons",
     "license": "Public domain",
     "bytes": 36537
+  },
+  "pre_vacutainer_set": {
+    "path": "assets/pre_analitico/pre_vacutainer_set.jpg",
+    "source_title": "File:Vacutainer blood bottles.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vacutainer_blood_bottles.jpg",
+    "artist": "Tannim101",
+    "license": "CC BY 3.0",
+    "bytes": 130861
+  },
+  "pre_vacutainer_rainbow": {
+    "path": "assets/pre_analitico/pre_vacutainer_rainbow.jpg",
+    "source_title": "File:Vacutainer tubes.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vacutainer_tubes.jpg",
+    "artist": "Håkan Dahlström from Helsingborg, Sweden",
+    "license": "CC BY 2.0",
+    "bytes": 97878
+  },
+  "pre_tube_blue": {
+    "path": "assets/pre_analitico/pre_tube_blue.jpg",
+    "source_title": "File:Blue vacutainer.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Blue_vacutainer.jpg",
+    "artist": "Whispyhistory",
+    "license": "CC BY-SA 4.0",
+    "bytes": 221091
+  },
+  "pre_tube_yellow": {
+    "path": "assets/pre_analitico/pre_tube_yellow.jpg",
+    "source_title": "File:Yellow vacutainer.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Yellow_vacutainer.jpg",
+    "artist": "Whispyhistory",
+    "license": "CC BY-SA 4.0",
+    "bytes": 169348
+  },
+  "pre_tube_edta": {
+    "path": "assets/pre_analitico/pre_tube_edta.jpg",
+    "source_title": "File:EDTA (chelator - anticoagulant) for full blood count.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:EDTA_(chelator_-_anticoagulant)_for_full_blood_count.jpg",
+    "artist": "Whispyhistory",
+    "license": "CC BY-SA 4.0",
+    "bytes": 248398
+  },
+  "pre_tube_grey": {
+    "path": "assets/pre_analitico/pre_tube_grey.jpg",
+    "source_title": "File:Grey vacutainer.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Grey_vacutainer.jpg",
+    "artist": "Whispyhistory",
+    "license": "CC BY-SA 4.0",
+    "bytes": 205548
+  },
+  "pre_hemolysis": {
+    "path": "assets/pre_analitico/pre_hemolysis.jpg",
+    "source_title": "File:HEMOLYSIS.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:HEMOLYSIS.jpg",
+    "artist": "Vioximiko",
+    "license": "CC BY-SA 4.0",
+    "bytes": 64948
+  },
+  "pre_lipemia": {
+    "path": "assets/pre_analitico/pre_lipemia.jpg",
+    "source_title": "File:Hyperlipidaemia - lipid in EDTA tube.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hyperlipidaemia_-_lipid_in_EDTA_tube.jpg",
+    "artist": "Mark-shea at English Wikipedia",
+    "license": "Public domain",
+    "bytes": 121311
+  },
+  "hem_neutrophil_seg": {
+    "path": "assets/atlas/photos/hem_neutrophil_seg.jpg",
+    "source_title": "File:20100825 023736 Neutrophil.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20100825_023736_Neutrophil.jpg",
+    "artist": "Bob Blaylock",
+    "license": "CC BY-SA 3.0",
+    "bytes": 51674
+  },
+  "hem_band_cell": {
+    "path": "assets/atlas/photos/hem_band_cell.jpg",
+    "source_title": "File:Band neutrophil.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Band_neutrophil.JPG",
+    "artist": "Bobjgalindo",
+    "license": "CC BY-SA 4.0",
+    "bytes": 87478
+  },
+  "hem_eosinophil": {
+    "path": "assets/atlas/photos/hem_eosinophil.jpg",
+    "source_title": "File:Blood-eosinophil1.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Blood-eosinophil1.jpg",
+    "artist": "Echinaceapallida",
+    "license": "CC BY-SA 4.0",
+    "bytes": 241966
+  },
+  "hem_basophil": {
+    "path": "assets/atlas/photos/hem_basophil.jpg",
+    "source_title": "File:Basophil (30439199890).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Basophil_(30439199890).jpg",
+    "artist": "NIAID",
+    "license": "CC BY 2.0",
+    "bytes": 240268
+  },
+  "hem_monocyte": {
+    "path": "assets/atlas/photos/hem_monocyte.jpg",
+    "source_title": "File:Blood-monocyte.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Blood-monocyte.jpg",
+    "artist": "Echinaceapallida",
+    "license": "CC BY-SA 4.0",
+    "bytes": 134694
+  },
+  "hem_lymphocyte": {
+    "path": "assets/atlas/photos/hem_lymphocyte.jpg",
+    "source_title": "File:Lymphocyte2.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lymphocyte2.jpg",
+    "artist": "No machine-readable author provided. NicolasGrandjean assumed (based on copyrigh",
+    "license": "CC BY-SA 3.0",
+    "bytes": 73604
+  },
+  "hem_toxic_gran": {
+    "path": "assets/atlas/photos/hem_toxic_gran.jpg",
+    "source_title": "File:Toxic granulation.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Toxic_granulation.JPG",
+    "artist": "Bobjgalindo",
+    "license": "CC BY-SA 4.0",
+    "bytes": 72658
+  },
+  "hem_elliptocyte": {
+    "path": "assets/atlas/photos/hem_elliptocyte.jpg",
+    "source_title": "File:Pencil cell or Pencil shaped RBC.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pencil_cell_or_Pencil_shaped_RBC.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY-SA 4.0",
+    "bytes": 77493
+  },
+  "hem_acanthocyte": {
+    "path": "assets/atlas/photos/hem_acanthocyte.jpg",
+    "source_title": "File:Acanthocytes, Peripheral Blood (3884092551).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Acanthocytes,_Peripheral_Blood_(3884092551).jpg",
+    "artist": "Ed Uthman from Houston, TX, USA",
+    "license": "CC BY 2.0",
+    "bytes": 160281
+  },
+  "hem_stippling": {
+    "path": "assets/atlas/photos/hem_stippling.jpg",
+    "source_title": "File:Basophilic stippling 2.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Basophilic_stippling_2.jpg",
+    "artist": "Prof. Erhabor Osaro",
+    "license": "CC BY-SA 4.0",
+    "bytes": 83466
+  },
+  "hem_howell_jolly": {
+    "path": "assets/atlas/photos/hem_howell_jolly.jpg",
+    "source_title": "File:Howell-Jolly smear 2010-11-17.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Howell-Jolly_smear_2010-11-17.JPG",
+    "artist": "Paulo Henrique Orlandi Mourao",
+    "license": "CC BY-SA 3.0",
+    "bytes": 121147
+  },
+  "hem_reticulocyte": {
+    "path": "assets/atlas/photos/hem_reticulocyte.jpg",
+    "source_title": "File:Reticulocytes Human Blood Supravital Stain.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Reticulocytes_Human_Blood_Supravital_Stain.jpg",
+    "artist": "Ed Uthman, MD, pathologist, Houston, Texas, USA",
+    "license": "CC BY 3.0",
+    "bytes": 102379
+  },
+  "hem_malaria_vivax": {
+    "path": "assets/atlas/photos/hem_malaria_vivax.jpg",
+    "source_title": "File:Microphotographs of Plasmodium vivax in Giemsa-stained thin blood films.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Microphotographs_of_Plasmodium_vivax_in_Giemsa-stained_thin_blood_films.jpg",
+    "artist": "Chavatte JM, Tan SB, Snounou G, Lin RT",
+    "license": "CC BY 4.0",
+    "bytes": 108502
+  },
+  "hem_malaria_falcip": {
+    "path": "assets/atlas/photos/hem_malaria_falcip.jpg",
+    "source_title": "File:Malaria falciparum ring forms.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Malaria_falciparum_ring_forms.jpg",
+    "artist": "Dr Graham Beards",
+    "license": "CC BY-SA 4.0",
+    "bytes": 133153
+  },
+  "uri_pyuria_bact": {
+    "path": "assets/atlas/photos/uri_pyuria_bact.jpg",
+    "source_title": "File:Bacterial UTI picture of urine microscopy showing plenty of pus cells and bacteria.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bacterial_UTI_picture_of_urine_microscopy_showing_plenty_of_pus_cells_and_bacteria.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY-SA 4.0",
+    "bytes": 102772
+  },
+  "uri_squamous_epith": {
+    "path": "assets/atlas/photos/uri_squamous_epith.jpg",
+    "source_title": "File:Normal flora, Pus cells and Epithelial cells.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Normal_flora,_Pus_cells_and_Epithelial_cells.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY-SA 4.0",
+    "bytes": 115137
+  },
+  "uri_epithelial_cast": {
+    "path": "assets/atlas/photos/uri_epithelial_cast.jpg",
+    "source_title": "File:Epithelial cell cast.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Epithelial_cell_cast.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY-SA 4.0",
+    "bytes": 149869
+  },
+  "uri_fat_bodies": {
+    "path": "assets/atlas/photos/uri_fat_bodies.jpg",
+    "source_title": "File:Oval Fat Bodies in Urine Microscopy.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Oval_Fat_Bodies_in_Urine_Microscopy.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY-SA 4.0",
+    "bytes": 53644
+  },
+  "uri_amorphous_urate": {
+    "path": "assets/atlas/photos/uri_amorphous_urate.jpg",
+    "source_title": "File:Amorphous urate crystals in Urine.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Amorphous_urate_crystals_in_Urine.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY-SA 4.0",
+    "bytes": 100180
+  },
+  "uri_amorphous_phos": {
+    "path": "assets/atlas/photos/uri_amorphous_phos.jpg",
+    "source_title": "File:Amorphous phosphate crystals in urine.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Amorphous_phosphate_crystals_in_urine.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY-SA 4.0",
+    "bytes": 109672
+  },
+  "uri_calcium_carb": {
+    "path": "assets/atlas/photos/uri_calcium_carb.jpg",
+    "source_title": "File:Calcium Carbonate Crystals in Urine Microscopy.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Calcium_Carbonate_Crystals_in_Urine_Microscopy.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY-SA 4.0",
+    "bytes": 66430
+  },
+  "uri_fungal_hyphae": {
+    "path": "assets/atlas/photos/uri_fungal_hyphae.jpg",
+    "source_title": "File:Fungal UTI picture of urine microscopy showing plenty of yeast cells and pus cells.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fungal_UTI_picture_of_urine_microscopy_showing_plenty_of_yeast_cells_and_pus_cells.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY-SA 4.0",
+    "bytes": 77425
+  },
+  "uri_trichomonas": {
+    "path": "assets/atlas/photos/uri_trichomonas.jpg",
+    "source_title": "File:Pus cells, Trichomonas and Epithelial cells in High Vaginal Swab (HVS) Wet Mount Microscopy.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pus_cells,_Trichomonas_and_Epithelial_cells_in_High_Vaginal_Swab_(HVS)_Wet_Mount_Microscopy.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY-SA 4.0",
+    "bytes": 100563
+  },
+  "par_giardia_troph": {
+    "path": "assets/atlas/photos/par_giardia_troph.jpg",
+    "source_title": "File:Giardia lamblia Trophont 1000x oil fecal sample 1.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Giardia_lamblia_Trophont_1000x_oil_fecal_sample_1.jpg",
+    "artist": "The Other 95%",
+    "license": "CC BY-SA 4.0",
+    "bytes": 77573
+  },
+  "par_ehist_troph": {
+    "path": "assets/atlas/photos/par_ehist_troph.jpg",
+    "source_title": "File:Entamoeba histolytica and rbc's.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Entamoeba_histolytica_and_rbc%27s.jpg",
+    "artist": "Iqbal Osman from Durban, North Coast, South Africa",
+    "license": "CC BY 2.0",
+    "bytes": 166280
+  },
+  "par_iodamoeba": {
+    "path": "assets/atlas/photos/par_iodamoeba.jpg",
+    "source_title": "File:I.Butschlii-cysts1.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:I.Butschlii-cysts1.jpg",
+    "artist": "http://dpd.cdc.gov/dpdx/HTML/ImageLibrary/IntestinalAmebae_il.htm",
+    "license": "Public domain",
+    "bytes": 11035
+  },
+  "par_blastocystis": {
+    "path": "assets/atlas/photos/par_blastocystis.jpg",
+    "source_title": "File:Four common forms of Blastocystis hominis Valzn.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Four_common_forms_of_Blastocystis_hominis_Valzn.jpg",
+    "artist": "Valentia Lim Valzn",
+    "license": "CC BY-SA 3.0",
+    "bytes": 27285
+  },
+  "par_cryptosporidium": {
+    "path": "assets/atlas/photos/par_cryptosporidium.jpg",
+    "source_title": "File:Cryptosporidium Ziehl Alae Gati.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cryptosporidium_Ziehl_Alae_Gati.jpg",
+    "artist": "Alae-eddine GATI",
+    "license": "CC BY-SA 3.0",
+    "bytes": 42566
+  },
+  "par_cystoisospora": {
+    "path": "assets/atlas/photos/par_cystoisospora.jpg",
+    "source_title": "File:Isospora belli.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Isospora_belli.jpg",
+    "artist": "UFRGS",
+    "license": "CC BY 4.0",
+    "bytes": 145575
+  },
+  "par_balantidium": {
+    "path": "assets/atlas/photos/par_balantidium.jpg",
+    "source_title": "File:Balantidium coli wet mount.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Balantidium_coli_wet_mount.jpg",
+    "artist": "Euthman",
+    "license": "CC BY-SA 2.5",
+    "bytes": 312066
+  },
+  "par_hdiminuta": {
+    "path": "assets/atlas/photos/par_hdiminuta.jpg",
+    "source_title": "File:H diminuta egg.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:H_diminuta_egg.jpg",
+    "artist": "cdc",
+    "license": "Public domain",
+    "bytes": 26252
+  },
+  "par_fasciola": {
+    "path": "assets/atlas/photos/par_fasciola.jpg",
+    "source_title": "File:Egg of Fasciola hepatica 08G0041 lores.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Egg_of_Fasciola_hepatica_08G0041_lores.jpg",
+    "artist": "Wikimedia Commons",
+    "license": "Public domain",
+    "bytes": 49522
   }
 }

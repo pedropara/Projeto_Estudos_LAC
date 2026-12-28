@@ -430,10 +430,21 @@ body {
   border-radius: 0 0.5rem 0.5rem 0;
 }
 .md-body img {
-  max-inline-size: min(100%, 260px);
+  max-inline-size: min(100%, 860px);
   height: auto;
   border-radius: 0.5rem;
   border: 1px solid var(--border);
+  cursor: zoom-in;
+}
+.md-body > p > img {
+  display: block;
+  margin-block: 1rem;
+}
+.md-body table img {
+  inline-size: 170px;
+  max-inline-size: 38vw;
+  display: block;
+  margin-inline: auto;
 }
 .md-body hr {
   border: 0;

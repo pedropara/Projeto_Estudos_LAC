@@ -32,6 +32,9 @@
 ## 2. Urocultura Quantitativa (O Carro-Chefe da Microbiologia na UBS)
 
 ### Semeadura Padronizada (Urina Homogeneizada SEM Centrifugar!)
+
+![Guia Visual de Semeadura e Interpretação Quantitativa de Urocultura](assets/pre_analitico/urocultura_contagem.svg)
+
 * **Meios ideais:** **Ágar CLED** (cresce Gram+ e Gram-, trava o véu do *Proteus* por ser pobre em eletrólitos e diferencia fermentadores de lactose em amarelo vs. não fermentadores em azul/verde) **OU Ágar Cromogênico para Urina (CPS / Chromagar Orientation)** *(um investimento maravilhoso para laboratório pequeno: já identifica **E. coli** direto pela cor rosa/vermelha com > 98% de especificidade, *Enterococcus* azul-turquesa, *Klebsiella/Enterobacter* azul-metálico e *Proteus* castanho!)*, ou a dupla **Ágar Sangue + Ágar MacConkey**.
 * **Cálculo pela Alça Calibrada:**
   * **Alça de 1 µL (0,001 mL):** Multiplicar nº de colônias por **1.000** (ex.: 25 colônias = $25.000\text{ UFC/mL}$; $> 100$ colônias = $> 100.000\text{ UFC/mL}$).

@@ -20,6 +20,8 @@
 
 A ordem evita **contaminação cruzada de aditivos** na agulha (ex.: o potássio do EDTA K2/K3 passando para o tubo de soro causa **pseudo-hipercalemia grave (> 7,0 mEq/L)** e **pseudo-hipocalcemia (< 5,0 mg/dL)** por quelação do cálcio e do magnésio, além de inibir a Fosfatase Alcalina!).
 
+![Infográfico da Sequência Padrão dos Tubos de Coleta a Vácuo e com Seringa](assets/pre_analitico/sequencia_tubos_vacuo.svg)
+
 ### Ordem para Coleta a Vácuo:
 1. **Frascos de Hemocultura** (se houver)
 2. **Azul Claro — Citrato de Sódio 3,2%** *(Coagulação: TP/INR, TTPa, Fibrinogênio)* — Homogeneizar 3 a 4 inversões suaves. **OBRIGATÓRIO preencher até a marca de nível (proporção exata 9:1 sangue:anticoagulante)!**
@@ -27,6 +29,17 @@ A ordem evita **contaminação cruzada de aditivos** na agulha (ex.: o potássio
 4. **Verde — Heparina de Lítio ou Sódio** *(Plasma para bioquímica de urgência / gasometria venosa, pouco usado em UBS)* — 8 a 10 inversões.
 5. **Roxo / Lilás — EDTA K2 ou K3** *(Sangue total: Hemograma, HbA1c, VHS, Reticulócitos, Tipagem ABO/Rh)* — 8 a 10 inversões suaves imediatas para evitar microcoágulos!
 6. **Cinza — Fluoreto de Sódio + EDTA/Oxalato** *(Plasma para Glicemia / Lactato / Curva Glicêmica quando não será centrifugado na hora)* — 8 a 10 inversões.
+
+### Galeria Fotográfica dos Tubos de Coleta (Cores Padrão das Tampas)
+
+| Fotografia Real do Tubo | Cor da Tampa e Aditivo | Principais Exames e Cuidados Críticos |
+| :---: | :--- | :--- |
+| ![Conjunto de tubos a vácuo](assets/pre_analitico/pre_vacutainer_set.jpg) | **Visão Geral dos Tubos da Rotina**<br>Azul (Citrato), Roxo (EDTA), Amarelo (Gel) e Vermelho (Seco/Ativador) | Conferir sempre a **data de validade** impressa no rótulo (tubo vencido perde o vácuo!) e rotular na presença do paciente. |
+| ![Tubo tampa azul claro Citrato](assets/pre_analitico/pre_tube_blue.jpg) | **2º na Coleta a Vácuo — Tampa Azul Claro**<br>*Citrato de Sódio tamponado 3,2% (0,109 M)* | **TP/INR, TTPa, Fibrinogênio.**<br>Respeitar rigorosamente a marca de enchimento (**9 partes de sangue : 1 parte de citrato**). Homogeneizar 3–4x suaves. |
+| ![Tubo tampa vermelha Soro](assets/pre_analitico/pre_vacutainer_rainbow.jpg) | **3º na Coleta a Vácuo — Tampa Vermelha**<br>*Ativador de coágulo (sílica) sem gel* | **Soro para Bioquímica, Sorologia e Imuno-hematologia** (preferido para provas cruzadas/banco de sangue onde o gel pode interferir). |
+| ![Tubo tampa amarela Gel Separador](assets/pre_analitico/pre_tube_yellow.jpg) | **3º na Coleta a Vácuo — Tampa Amarela Ouro**<br>*Ativador de coágulo + Gel Separador (SST)* *(note o gel transparente no fundo do tubo!)* | **Carro-chefe da Bioquímica, Sorologia e Hormônios.**<br>Homogeneizar 5–8x e **esperar coagular em pé por 15–30 min** antes de centrifugar (evita fibrina!). |
+| ![Tubo tampa roxa EDTA](assets/pre_analitico/pre_tube_edta.jpg) | **5º na Coleta a Vácuo — Tampa Roxa / Lilás**<br>*EDTA K2 ou K3 jateado na parede interna* *(note as microgotas secas na parede!)* | **Hemograma, HbA1c, VHS, Reticulócitos, Tipagem ABO/Rh.**<br>Homogeneizar 8–10x imediatamente! **Rico em Potássio e quelante de Cálcio** — nunca coletar antes do soro! |
+| ![Tubo tampa cinza Fluoreto](assets/pre_analitico/pre_tube_grey.jpg) | **6º na Coleta a Vácuo — Tampa Cinza**<br>*Fluoreto de Sódio (inibidor da enolase/glicólise) + EDTA* | **Glicemia de Jejum, Curva Glicêmica (TOTG 75g) e Lactato**, especialmente quando a centrifugação não for imediata. |
 
 > **ATENÇÃO — Coleta com Seringa e Agulha ou Escalpe (Butterfly):**
 > * Se usar **escalpe (butterfly)** e o **primeiro tubo for o Azul (Citrato)**, o ar da mangueirinha entra no tubo e reduz o volume de sangue aspirado (subpreenchimento). Use um **tubo de descarte sem aditivo (ou outro tubo azul sem preencher)** apenas para preencher o espaço morto do escalpe antes de encaixar o tubo azul definitivo!
@@ -96,11 +109,14 @@ Em Centro de Saúde, pacientes idosos ou com baixa escolaridade frequentemente t
   * **Soro (Bioquímica/Imuno):** Aguardar coagulação completa (**15–30 min**). Centrifugar a **1.500 a 2.000 x g por 10 minutos** (em centrífugas comuns de bancada de raio ~10–12 cm, isso equivale a cerca de **3.000 a 3.500 rpm por 10 min**). *Centrifugar soro antes de coagular gera coágulo de **fibrina ("gelatina" no soro)**, que entope a agulha do aparelho de bioquímica e causa resultados falsamente baixos por pipetagem curta!*
   * **Plasma Citrato (TP/TTPa):** Precisa de **plasma pobre em plaquetas (< 10.000/µL)** → centrifugar a **1.500 x g (3.000–3.500 rpm) por 15 minutos**.
 
-### Tabela Rápida do Impacto da Hemólise no Soro
-A hemácia tem muito mais **Potássio, LDH, AST (TGO), Magnésio e Fósforo** dentro dela do que no plasma, além da cor vermelha da hemoglobina interferir na leitura óptica!
-* **Aumentam muito mesmo com hemólise leve/moderada:** **Potássio ($K^+$), LDH (Desidrogenase Láctica), AST (TGO)**, Bilirrubina Indireta/Total (dependendo do método), Ferro, Magnésio, Fósforo.
-* **Sofrem redução ou interferência óptica:** Insulina (degradada por insulinase eritrocitária), Fosfatase Alcalina, Bilirrubina Direta (falsa queda em diazorreação).
-* **Conduta:** Soro visivelmente rosado/avermelhado (> 50–100 mg/dL de Hb livre) → **NÃO libere Potássio, LDH ou TGO!** Solicite recoleta.
+### Tabela Rápida e Guia Visual dos Interferentes no Soro (HIL: Hemólise, Icterícia, Lipemia)
+
+![Guia Visual de Inspeção do Soro Pós-Centrifugação](assets/pre_analitico/escala_hil_soro.svg)
+
+| Fotografia Real na Bancada | Interferente Visual | Impacto Direto nos Resultados e Conduta |
+| :---: | :--- | :--- |
+| ![Escala real de hemólise em soro](assets/pre_analitico/pre_hemolysis.jpg) | **Gradiente Real de Hemólise**<br>*(Da esquerda p/ direita: soro amarelo-citrino normal até hemólise acentuada vermelha)* | A hemácia tem muito mais **$K^+$, LDH, AST (TGO), Magnésio e Fósforo** que o plasma!<br>• **Sobe falsamente:** **Potássio ($K^+$), LDH, AST (TGO)**, Ferro, Fósforo.<br>• **Conduta:** Soro rosado/avermelhado $\rightarrow$ **NÃO liberar $K^+$, LDH ou TGO!** Pedir recoleta. |
+| ![Tubo com lipemia intensa leitosa](assets/pre_analitico/pre_lipemia.jpg) | **Amostra Intensamente Lipêmica**<br>*(Camada superior de plasma branco-leitoso opaco por quilomícrons / VLDL — hipertrigliceridemia)* | • Turva leituras fotométricas de ponto final;<br>• **Eleva falsamente a Hemoglobina e o CHCM ($> 36,5\text{ g/dL}$)** no contador hematológico;<br>• Causa pseudo-hiponatremia em ISE indireto. |
 
 ---
 

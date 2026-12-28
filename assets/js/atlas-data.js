@@ -851,5 +851,524 @@ window.LAC_ATLAS_ITEMS = [
       <text x="110" y="130" font-size="10" font-weight="bold" text-anchor="middle" fill="#334155">Formato em "D" (1 lado reto + 1 convexo)</text>
       <text x="110" y="146" font-size="9" text-anchor="middle" fill="#555">Transparente com larva no interior</text>
     </svg>`
+  },
+
+  // ==================== EXPANSÃO HEMATOLOGIA (+14) ====================
+  {
+    id: "hem_neutrophil_seg",
+    category: "Hematologia",
+    subcategory: "Fórmula Leucocitária Normal",
+    name: "Neutrófilo Segmentado Normal",
+    stain: "Panótico / Giemsa — 100x",
+    urgency: "Comensal / Fisiológico",
+    photo: "assets/atlas/photos/hem_neutrophil_seg.jpg",
+    features: [
+      "12 a 15 µm, núcleo dividido em 2 a 5 lóbulos (geralmente 3 a 4) unidos por FILAMENTO FINO de cromatina.",
+      "Citoplasma róseo-claro com granulação específica fina e discreta."
+    ],
+    dontConfuse: "Bastonete (no bastonete NÃO há filamento fino separando os lóbulos; o istmo tem largura uniforme ≥ 1/3 do lóbulo).",
+    clinical: "Principal leucócito circulante no adulto (45% a 70% | ~1.800 a 7.500/µL). Aumenta em infecções bacterianas, inflamação, estresse/corticoide e gestação.",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#f8f5fc"/><circle cx="110" cy="76" r="42" fill="#f6dfeb" stroke="#c08bb0" stroke-width="2"/><circle cx="92" cy="64" r="12" fill="#5b2c91"/><circle cx="124" cy="62" r="13" fill="#5b2c91"/><circle cx="114" cy="92" r="12" fill="#5b2c91"/><path d="M92 64 Q108 55 124 62 Q126 78 114 92" fill="none" stroke="#3c1a63" stroke-width="2"/><text x="110" y="144" font-size="10" font-weight="bold" text-anchor="middle" fill="#4b2178">3–4 lóbulos ligados por filamento fino</text></svg>`
+  },
+  {
+    id: "hem_band_cell",
+    category: "Hematologia",
+    subcategory: "Série Branca / Plaquetas",
+    name: "Neutrófilo Bastonete (Desvio à Esquerda)",
+    stain: "Panótico / Giemsa — 100x",
+    urgency: "Patológico",
+    photo: "assets/atlas/photos/hem_band_cell.jpg",
+    features: [
+      "Núcleo não segmentado em formato de ferradura ('C', 'U' ou 'S') sem estrangulamento filiforme.",
+      "Critério ICSH/PNCQ: a ponte/istmo mantém largura ≥ 1/3 da parte mais larga do núcleo."
+    ],
+    dontConfuse: "Segmentado com lóbulos sobrepostos! Regra ICSH: na dúvida entre bastonete e segmentado dobrado, conte como SEGMENTADO.",
+    clinical: "Aumento de bastonetes (+ metamielócitos/mielócitos) caracteriza o Desvio à Esquerda, típico de infecções bacterianas agudas e processos inflamatórios agudos.",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#f8f5fc"/><circle cx="110" cy="76" r="42" fill="#f6dfeb" stroke="#c08bb0" stroke-width="2"/><path d="M88 94 A24 24 0 1 1 132 94" fill="none" stroke="#5b2c91" stroke-width="16" stroke-linecap="round"/><text x="110" y="144" font-size="10" font-weight="bold" text-anchor="middle" fill="#4b2178">Núcleo em "C / Ferradura" sem filamento</text></svg>`
+  },
+  {
+    id: "hem_toxic_gran",
+    category: "Hematologia",
+    subcategory: "Série Branca / Plaquetas",
+    name: "Granulações Tóxicas Grosseiras em Neutrófilos",
+    stain: "Panótico / Giemsa — 100x",
+    urgency: "Patológico",
+    photo: "assets/atlas/photos/hem_toxic_gran.jpg",
+    features: [
+      "Grânulos primários azurofílicos grandes, escuros (roxo-azulados) e abundantes espalhados no citoplasma dos neutrófilos.",
+      "Frequentemente associados a vacúolos citoplasmáticos (fagocitose bacteriana) e Corpos de Döhle (manchas azul-claras periféricas)."
+    ],
+    dontConfuse: "Corante Panótico velho/desbalanceado (pH errado) ou tempo excessivo no azul — no artefato de coloração TODOS os neutrófilos de todos os pacientes do dia ficam granulados!",
+    clinical: "Forte marcador de infecção bacteriana sistêmica / sepse, queimaduras ou uso de G-CSF (filgrastim). Graduar segundo ICSH (discreta/moderada/acentuada).",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#f8f5fc"/><circle cx="110" cy="74" r="43" fill="#f5d5e5" stroke="#b37aa0" stroke-width="2"/><circle cx="94" cy="64" r="12" fill="#5b2c91"/><circle cx="122" cy="60" r="12" fill="#5b2c91"/><circle cx="114" cy="88" r="11" fill="#5b2c91"/><g fill="#2d0f52"><circle cx="80" cy="78" r="2.3"/><circle cx="86" cy="92" r="2.5"/><circle cx="98" cy="98" r="2.2"/><circle cx="132" cy="80" r="2.6"/><circle cx="138" cy="68" r="2.2"/><circle cx="105" cy="46" r="2.4"/><circle cx="126" cy="98" r="2.3"/><circle cx="76" cy="62" r="2.3"/></g><circle cx="92" cy="84" r="5" fill="#fff"/><text x="110" y="144" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#4b2178">Grânulos escuros grosseiros + Vacúolos</text></svg>`
+  },
+  {
+    id: "hem_eosinophil",
+    category: "Hematologia",
+    subcategory: "Fórmula Leucocitária Normal",
+    name: "Eosinófilo",
+    stain: "Panótico / Giemsa — 100x",
+    urgency: "Comensal / Fisiológico",
+    photo: "assets/atlas/photos/hem_eosinophil.jpg",
+    features: [
+      "Núcleo classicamente BILOBULADO ('em óculos / fone de ouvido').",
+      "Citoplasma totalmente preenchido por grânulos esféricos grandes, uniformes e refringentes de cor VERMELHO-ALARANJADA (tijolo) que NÃO encobrem o núcleo."
+    ],
+    dontConfuse: "Neutrófilo com granulação tóxica (no neutrófilo os grânulos são roxo-escuros finos/irregulares, nunca esferas laranja-vivas!).",
+    clinical: "Normal: 1% a 5% (50 a 500/µL). Eosinofilia (> 500/µL) na UBS: Helmintíases com ciclo tecidual (Strongyloides!, Ascaris, Ancilostomídeos, Schistosoma, Toxocara), alergias (asma/rinite/eczema) e farmacodermias. *Nota: no contador de 3 partes, eosinofilia cai dentro da fração MID/MXD!*",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#fff7f2"/><circle cx="110" cy="74" r="42" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/><g fill="#ea580c"><circle cx="80" cy="60" r="3.5"/><circle cx="88" cy="95" r="3.5"/><circle cx="100" cy="103" r="3.5"/><circle cx="122" cy="102" r="3.5"/><circle cx="136" cy="90" r="3.5"/><circle cx="140" cy="62" r="3.5"/><circle cx="110" cy="44" r="3.5"/><circle cx="96" cy="46" r="3.5"/><circle cx="125" cy="46" r="3.5"/></g><circle cx="93" cy="74" r="14" fill="#5b2c91"/><circle cx="127" cy="74" r="14" fill="#5b2c91"/><path d="M93 62 Q110 52 127 62" fill="none" stroke="#5b2c91" stroke-width="2.5"/><text x="110" y="144" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#c2410c">Núcleo Bilobulado + Grânulos Alaranjados</text></svg>`
+  },
+  {
+    id: "hem_basophil",
+    category: "Hematologia",
+    subcategory: "Fórmula Leucocitária Normal",
+    name: "Basófilo",
+    stain: "Panótico / Giemsa — 100x",
+    urgency: "Comensal / Fisiológico",
+    photo: "assets/atlas/photos/hem_basophil.jpg",
+    features: [
+      "Leucócito mais raro do sangue periférico (0% a 1%).",
+      "Grânulos grandes, grosseiros, azul-pretos/roxo-escuros (ricos em histamina e heparina) que FICAM POR CIMA DO NÚCLEO, ocultando seu contorno ('amora preta')."
+    ],
+    dontConfuse: "Neutrófilo com granulação tóxica intensa.",
+    clinical: "Basofilia persistente (> 200/µL ou > 3–5%) acompanhada de leucocitose intensa e desvio à esquerda escalonado (mielócitos/metamielócitos) é sinal clássico de Leucemia Mieloide Crônica (LMC)!",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#f6f4fb"/><circle cx="110" cy="74" r="40" fill="#ddd6fe" stroke="#5b21b6" stroke-width="2"/><ellipse cx="110" cy="74" rx="24" ry="18" fill="#6d28d9"/><g fill="#1e1b4b"><circle cx="92" cy="60" r="4.5"/><circle cx="108" cy="56" r="5"/><circle cx="124" cy="62" r="4.5"/><circle cx="86" cy="75" r="5"/><circle cx="102" cy="74" r="5.5"/><circle cx="118" cy="75" r="5"/><circle cx="132" cy="78" r="4.5"/><circle cx="96" cy="90" r="5"/><circle cx="114" cy="90" r="5"/></g><text x="110" y="144" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#3730a3">Grânulos roxo-escuros cobrindo o núcleo</text></svg>`
+  },
+  {
+    id: "hem_monocyte",
+    category: "Hematologia",
+    subcategory: "Fórmula Leucocitária Normal",
+    name: "Monócito",
+    stain: "Panótico / Giemsa — 100x",
+    urgency: "Comensal / Fisiológico",
+    photo: "assets/atlas/photos/hem_monocyte.jpg",
+    features: [
+      "MAIOR célula do sangue periférico normal (15 a 22 µm).",
+      "Núcleo grande em formato de RIM (reniforme), ferradura larga ou dobrado ('cerebriforme'), cromatina frouxa rendilhada sem nucléolos.",
+      "Citoplasma abundante AZUL-ACINZENTADO ('cor de céu nublado / vidro fosco') frequentemente contendo pequenos VACÚOLOS claros."
+    ],
+    dontConfuse: "Linfócito reativo (o linfócito reativo tem citoplasma azul mais vivo nas bordas moldando hemácias e cromatina em blocos mais densos) ou promonócito/blasto.",
+    clinical: "Normal: 2% a 10% (200 a 900/µL). Monocitose ocorre em fase de recuperação medular, infecções crônicas (tuberculose, sífilis, endocardite, leishmaniose), viroses e LMMC em idosos.",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#f1f5f9"/><circle cx="110" cy="74" r="46" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/><path d="M92 52 C72 58, 74 96, 98 98 C114 98, 106 80, 114 74 C122 68, 134 92, 138 72 C140 52, 110 46, 92 52 Z" fill="#6b4c9a"/><circle cx="84" cy="94" r="4.5" fill="#fff"/><circle cx="136" cy="92" r="4" fill="#fff"/><circle cx="132" cy="52" r="3.5" fill="#fff"/><text x="110" y="144" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#334155">Núcleo reniforme + Citoplasma cinza-azulado c/ vacúolos</text></svg>`
+  },
+  {
+    id: "hem_lymphocyte",
+    category: "Hematologia",
+    subcategory: "Fórmula Leucocitária Normal",
+    name: "Linfócito Típico Maduro",
+    stain: "Panótico / Giemsa — 100x",
+    urgency: "Comensal / Fisiológico",
+    photo: "assets/atlas/photos/hem_lymphocyte.jpg",
+    features: [
+      "Pequeno (7 a 10 µm — diâmetro do núcleo parecido com o de uma hemácia normal!).",
+      "Núcleo redondo/oval ocupando 80–90% da célula, cromatina CONDENSADA em blocos roxo-escuros (sem nucléolos visíveis).",
+      "Escasso anel fino de citoplasma AZUL-CLARO límpido."
+    ],
+    dontConfuse: "Eritroblasto ortocromático! O linfócito tem anel de citoplasma AZUL-CLARO; o eritroblasto tem citoplasma ROSA/CINZA igual às hemácias e núcleo 'pingo de nanquim'!",
+    clinical: "Em adultos: 20% a 45%. ATENÇÃO EM PEDIATRIA NA UBS: Crianças de 4 meses a 4–6 anos têm LINFOCITOSE FISIOLÓGICA (50% a 65% de linfócitos é o NORMAL da criança pequena, não é leucemia nem virose só por ter mais linfócitos que neutrófilos!).",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#f0f9ff"/><circle cx="110" cy="74" r="32" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/><circle cx="107" cy="75" r="26" fill="#4c1d95"/><text x="110" y="132" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#0369a1">Cromatina condensada + Fino halo azul-claro</text><text x="110" y="147" font-size="8.5" text-anchor="middle" fill="#555">Predomina fisiologicamente em crianças &lt; 5 anos!</text></svg>`
+  },
+  {
+    id: "hem_elliptocyte",
+    category: "Hematologia",
+    subcategory: "Série Vermelha",
+    name: "Eliptócitos / Células em Charuto (Pencil Cells)",
+    stain: "Panótico / Giemsa — 100x",
+    urgency: "Patológico",
+    photo: "assets/atlas/photos/hem_elliptocyte.jpg",
+    features: [
+      "Hemácias alongadas ovais ou cilíndricas ('em charuto / lápis') com EXTREMIDADES ARREDONDADAS ROMBAS e palidez central."
+    ],
+    dontConfuse: "Drepanócitos da anemia falciforme (drepanócitos são curvos em foice e têm PONTAS AGUDAS AFILADAS!).",
+    clinical: "Em pequena/moderada quantidade junto com microcitose, hipocromia (halo branco largo) e RDW alto (> 15%) = achado clássico da ANEMIA FERROPRIVA na UBS! Se > 25–60% das hemácias forem eliptócitos normocrômicos sem anemia grave = Eliptocitose Hereditária.",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#fdf6f6"/><rect x="42" y="58" width="64" height="24" rx="12" fill="#f29b9b" stroke="#b84b4b" stroke-width="2"/><rect x="54" y="65" width="40" height="10" rx="5" fill="#fff5f5"/><ellipse cx="155" cy="75" rx="28" ry="15" fill="#f29b9b" stroke="#b84b4b" stroke-width="2"/><ellipse cx="155" cy="75" rx="16" ry="7" fill="#fff5f5"/><text x="110" y="132" font-size="10" font-weight="bold" text-anchor="middle" fill="#8f1d1d">Pontas Arredondadas ("Charuto") + Hipocromia</text><text x="110" y="147" font-size="9" text-anchor="middle" fill="#555">Muito comum na Anemia Ferropriva</text></svg>`
+  },
+  {
+    id: "hem_acanthocyte",
+    category: "Hematologia",
+    subcategory: "Série Vermelha",
+    name: "Acantócitos (Spur Cells) vs. Equinócitos (Crenadas)",
+    stain: "Panótico / Giemsa — 100x",
+    urgency: "Patológico",
+    photo: "assets/atlas/photos/hem_acanthocyte.jpg",
+    features: [
+      "Acantócitos: Hemácias densas sem halo central com POUCAS (3 a 12) projeções/espículas de comprimentos e espaçamentos IRREGULARES (pontas em clava/esporão).",
+      "Equinócitos (Crenadas): 10 a 30 espículas CURTAS, REGULARES e simétricas mantendo o halo central!"
+    ],
+    dontConfuse: "Equinócito artefatual (sangue velho no EDTA > 6h ou excesso de EDTA em tubo pouco cheio cria crenadas em quase todas as hemácias!).",
+    clinical: "Acantócitos verdadeiros: Hepatopatia alcoólica/cirrose grave, pós-esplenectomia, hipotireoidismo grave e abetalipoproteinemia. Equinócitos in vivo: Uremia / Insuficiência Renal avançada.",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#fdf6f6"/><path d="M62 42 L68 56 L88 48 L76 66 L94 78 L75 82 L80 102 L64 88 L46 104 L52 82 L32 76 L50 66 L42 48 L57 57 Z" fill="#c93b3b" stroke="#7a1111" stroke-width="1.8"/><text x="64" y="124" font-size="9" font-weight="bold" text-anchor="middle" fill="#7a1111">Acantócito (Irregular)</text><circle cx="158" cy="74" r="22" fill="#ec8282" stroke="#9e2a2a" stroke-width="5" stroke-dasharray="3,3"/><circle cx="158" cy="74" r="9" fill="#fdf2f2"/><text x="158" y="124" font-size="9" font-weight="bold" text-anchor="middle" fill="#555">Equinócito (Simétrico)</text></svg>`
+  },
+  {
+    id: "hem_stippling",
+    category: "Hematologia",
+    subcategory: "Série Vermelha",
+    name: "Pontilhado Basófilo Eritrocitário",
+    stain: "Panótico / Giemsa — 100x",
+    urgency: "Patológico",
+    photo: "assets/atlas/photos/hem_stippling.jpg",
+    features: [
+      "Múltiplos pequenos grânulos ou pontinhos azul-escuros distribuídos por todo o interior da hemácia (agregados de ribossomos/RNA precipitados)."
+    ],
+    dontConfuse: "Precipitado de corante Panótico sujo sobre a lâmina (o precipitado sujo aparece TAMBÉM fora das hemácias no fundo branco; o pontilhado basófilo respeita estritamente o contorno interno da hemácia!).",
+    clinical: "Pontilhado grosseiro: Traço Beta-Talassêmico (ajuda muito a diferenciar de ferropriva!), Intoxicação por Chumbo (saturnismo ocupacional — fábricas de baterias/reciclagem!) e anemias megaloblásticas/diseritropoiéticas.",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#fdf6f6"/><circle cx="110" cy="72" r="34" fill="#eb8c8c" stroke="#a63232" stroke-width="2"/><g fill="#1e3a8a"><circle cx="96" cy="56" r="2"/><circle cx="112" cy="52" r="2.2"/><circle cx="124" cy="60" r="2"/><circle cx="88" cy="70" r="2.2"/><circle cx="104" cy="68" r="1.8"/><circle cx="118" cy="73" r="2.2"/><circle cx="130" cy="76" r="1.8"/><circle cx="94" cy="84" r="2"/><circle cx="108" cy="86" r="2.3"/><circle cx="122" cy="88" r="2"/></g><text x="110" y="135" font-size="10" font-weight="bold" text-anchor="middle" fill="#1e3a8a">Pontos azul-escuros DENTRO da hemácia</text><text x="110" y="150" font-size="8.5" text-anchor="middle" fill="#555">Talassemias • Intoxicação por Chumbo</text></svg>`
+  },
+  {
+    id: "hem_howell_jolly",
+    category: "Hematologia",
+    subcategory: "Série Vermelha",
+    name: "Corpúsculo de Howell-Jolly",
+    stain: "Panótico / Giemsa — 100x",
+    urgency: "Patológico",
+    photo: "assets/atlas/photos/hem_howell_jolly.jpg",
+    features: [
+      "Inclusão esférica ÚNICA (raramente duas), perfeitamente redonda (~1 µm), cor roxo-escura/preta intensa localizada na periferia da hemácia (fragmento remanescente de DNA nuclear)."
+    ],
+    dontConfuse: "Plaqueta pousada em cima da hemácia! A plaqueta em cima da hemácia forma um HALO BRANCO claro ao seu redor e tem contorno granuloso; o Howell-Jolly NÃO tem halo branco e está no mesmo foco interno da hemácia!",
+    clinical: "Marca clássica de ASPLENIA FUNCIONAL OU ESPLENECTOMIA (o baço normal retira esses fragmentos!). Muito frequente em adultos/crianças maiores com Anemia Falciforme (autoesplenectomia por infartos esplênicos), pós-cirurgia de trauma e anemia megaloblástica grave.",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#fdf6f6"/><circle cx="110" cy="72" r="34" fill="#eb8282" stroke="#a63232" stroke-width="2"/><circle cx="126" cy="58" r="5.5" fill="#2e1065"/><text x="110" y="132" font-size="10" font-weight="bold" text-anchor="middle" fill="#2e1065">Esfera Única Roxo-Escura Periférica (Sem Halo)</text><text x="110" y="148" font-size="9" text-anchor="middle" fill="#555">Esplenectomia • Anemia Falciforme (Asplenia)</text></svg>`
+  },
+  {
+    id: "hem_reticulocyte",
+    category: "Hematologia",
+    subcategory: "Série Vermelha",
+    name: "Reticulócitos (Coloração Supravital)",
+    stain: "Azul de Cresil Brilhante ou Novo Azul de Metileno — 100x",
+    urgency: "Comensal / Fisiológico",
+    photo: "assets/atlas/photos/hem_reticulocyte.jpg",
+    features: [
+      "Hemácias jovens anucleadas (1 a 2 dias no sangue) contendo rede filamentosa ou grânulos precipitados azul-escuros de RNA ribossômico (mínimo ≥ 2 grânulos conectados/nítidos).",
+      "Nota: No esfregaço comum corado pelo Panótico/Giemsa, os reticulócitos aparecem como hemácias maiores levemente azul-acinzentadas chamadas POLICROMATÓFILOS (Policromasia)!"
+    ],
+    dontConfuse: "Corpúsculos de Heinz (precipitados de Hb oxidada únicos presos à membrana).",
+    clinical: "Diferencia anemias HIPERPROLIFERATIVAS (reticulócitos altos > 2,5% ou > 100.000/µL: Anemias Hemolíticas, Sangramento Agudo ou resposta de 5–7 dias após iniciar Sulfato Ferroso/Vitamina B12!) de anemias HIPOPROLIFERATIVAS (reticulócitos baixos: carencial não tratada, DRC, aplasia).",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#eef8fa"/><circle cx="76" cy="72" r="28" fill="#99d5df" stroke="#2c7a8c" stroke-width="2"/><path d="M62 66 Q75 56 86 68 Q72 80 65 78 M74 58 L80 84" fill="none" stroke="#1e3a8a" stroke-width="2.2"/><circle cx="152" cy="72" r="25" fill="#b3e0e8" stroke="#2c7a8c" stroke-width="1.8"/><text x="110" y="132" font-size="10" font-weight="bold" text-anchor="middle" fill="#0f5266">Rede Filamentosa Azul de RNA (Supravital)</text><text x="110" y="148" font-size="9" text-anchor="middle" fill="#555">Avalia resposta regenerativa da medula óssea</text></svg>`
+  },
+  {
+    id: "hem_malaria_vivax",
+    category: "Hematologia",
+    subcategory: "Hemoparasitas",
+    name: "Plasmodium vivax (Malária — Trofozoítos e Gametócitos)",
+    stain: "Giemsa (Gota Espessa / Esfregaço Delgado) — 100x",
+    urgency: "Crítico / Alerta",
+    photo: "assets/atlas/photos/hem_malaria_vivax.jpg",
+    features: [
+      "Parasita preferencialmente hemácias JOVENS (reticulócitos) → a hemácia parasitada fica AUMENTADA DE TAMANHO e deformada!",
+      "Presença abundante de granulações róseas finas de SCHÜFFNER na hemácia.",
+      "Vê-se todas as formas evolutivas no sangue periférico: anéis ameboides irregulares, esquizontes e gametócitos redondos grandes."
+    ],
+    dontConfuse: "Plaquetas sobre hemácias! O Plasmodium verdadeiro tem CROMATINA VERMELHO-RUBI (ponto nuclear) + CITOPLASMA AZUL nítido dentro da hemácia!",
+    clinical: "VALOR CRÍTICO E NOTIFICAÇÃO IMEDIATA! Responsável por ~85% dos casos de malária no Brasil (viajantes/moradores da Amazônia Legal ou Mata Atlântica com febre + calafrios + plaquetopenia — muitas vezes confundido inicialmente com Dengue na UBS!).",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#fdf6f6"/><ellipse cx="110" cy="72" rx="40" ry="34" fill="#f5baba" stroke="#b84b4b" stroke-width="2"/><g fill="#d946ef"><circle cx="84" cy="60" r="1.4"/><circle cx="132" cy="58" r="1.4"/><circle cx="88" cy="84" r="1.4"/><circle cx="136" cy="80" r="1.4"/><circle cx="110" cy="48" r="1.4"/><circle cx="108" cy="96" r="1.4"/></g><path d="M95 72 C95 56, 124 56, 126 74 C128 88, 102 90, 95 72 Z" fill="none" stroke="#2563eb" stroke-width="4.5"/><circle cx="102" cy="59" r="5" fill="#dc2626"/><text x="110" y="132" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#8f1d1d">Hemácia Aumentada + Grânulos de Schüffner + Anel</text><text x="110" y="148" font-size="9" font-weight="bold" text-anchor="middle" fill="#b91c1c">Notificação e Tratamento Imediatos!</text></svg>`
+  },
+  {
+    id: "hem_malaria_falcip",
+    category: "Hematologia",
+    subcategory: "Hemoparasitas",
+    name: "Plasmodium falciparum (Anéis Delicados / Múltiplos)",
+    stain: "Giemsa (Gota Espessa / Esfregaço Delgado) — 100x",
+    urgency: "Crítico / Alerta",
+    photo: "assets/atlas/photos/hem_malaria_falcip.jpg",
+    features: [
+      "Hemácias parasitadas mantêm TAMANHO NORMAL.",
+      "Múltiplos trofozoítos em anel delicado dentro da mesma hemácia, frequentemente com 2 pontos de cromatina ('fone de ouvido') e formas 'accolé/appliqué' na borda da membrana.",
+      "Gametócitos patognomônicos em formato de 'BANANA / SALSICHA / MEIA-LUA'!(Raramente vê-se trofozoíto maduro/esquizonte no sangue periférico, exceto malária cerebral gravíssima!)."
+    ],
+    dontConfuse: "Babesia (raríssima, faz tétrade em cruz de Malta sem pigmento malárico).",
+    clinical: "EMERGÊNCIA MÉDICA ABSOLUTA! P. falciparum pode evoluir para malária cerebral, insuficiência renal e óbito em poucas horas se não tratado imediatamente!",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#fdf6f6"/><circle cx="72" cy="72" r="30" fill="#f09c9c" stroke="#b84b4b" stroke-width="2"/><circle cx="64" cy="66" r="8" fill="none" stroke="#2563eb" stroke-width="2.5"/><circle cx="59" cy="60" r="3" fill="#dc2626"/><circle cx="69" cy="60" r="3" fill="#dc2626"/><circle cx="83" cy="80" r="7" fill="none" stroke="#2563eb" stroke-width="2.5"/><circle cx="88" cy="75" r="3" fill="#dc2626"/><path d="M136 96 C144 56, 174 44, 192 52 C176 66, 164 82, 160 104 Z" fill="#60a5fa" stroke="#1d4ed8" stroke-width="2"/><circle cx="166" cy="74" r="5" fill="#dc2626"/><text x="110" y="134" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#b91c1c">Poliparasitismo em Anel + Gametócito em "Banana"</text><text x="110" y="149" font-size="9" font-weight="bold" text-anchor="middle" fill="#7f1d1d">EMERGÊNCIA MÉDICA — Risco de Malária Grave!</text></svg>`
+  },
+
+  // ==================== EXPANSÃO URINÁLISE (+9) ====================
+  {
+    id: "uri_pyuria_bact",
+    category: "Urinálise",
+    subcategory: "Cilindros e Células",
+    name: "Leucocitúria (Piúria) + Bacteriúria em ITU",
+    stain: "Sedimento Urinário a Fresco — 40x",
+    urgency: "Patológico",
+    photo: "assets/atlas/photos/uri_pyuria_bact.jpg",
+    features: [
+      "Numerosos leucócitos polimorfonucleares (piócitos: esferas granulosas de ~10–12 µm, cerca de 1,5 a 2x maiores que as hemácias, com núcleo lobulado visível).",
+      "Fundo repleto de bastonetes móveis/vibrantes (enterobactérias) ou cocos."
+    ],
+    dontConfuse: "Células epiteliais tubulares renais (são um pouco maiores e têm 1 núcleo único grande redondo excêntrico, não lobulado).",
+    clinical: "Quadro clássico de Infecção do Trato Urinário (ITU — Cistite ou Pielonefrite). Valor de referência habitual: até 4–5 leucócitos/campo (400x) ou < 10.000/mL. Nota: Piúria estéril (muitos leucócitos sem bactérias em urocultura comum) → pensar em uso prévio de antibiótico, Chlamydia/uretrite, nefrolitíase ou Tuberculose Renal!",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#f8fafc"/><g fill="#e2e8f0" stroke="#475569" stroke-width="1.8"><circle cx="66" cy="64" r="15"/><circle cx="112" cy="78" r="15"/><circle cx="154" cy="58" r="15"/></g><g fill="#64748b"><circle cx="63" cy="61" r="4"/><circle cx="70" cy="67" r="4"/><circle cx="109" cy="75" r="4"/><circle cx="116" cy="81" r="4"/><circle cx="151" cy="55" r="4"/><circle cx="158" cy="61" r="4"/></g><g stroke="#0f766e" stroke-width="2.5" stroke-linecap="round"><line x1="88" y1="44" x2="96" y2="48"/><line x1="132" y1="98" x2="141" y2="95"/><line x1="45" y1="96" x2="54" y2="100"/><line x1="168" y1="90" x2="176" y2="94"/><line x1="90" y1="108" x2="99" y2="106"/></g><text x="110" y="142" font-size="10" font-weight="bold" text-anchor="middle" fill="#0f766e">Piócitos Granulosos + Bacilos Livres (ITU)</text></svg>`
+  },
+  {
+    id: "uri_squamous_epith",
+    category: "Urinálise",
+    subcategory: "Cilindros e Células",
+    name: "Células Epiteliais Escamosas (Pavimentosas)",
+    stain: "Sedimento Urinário a Fresco — 10x e 40x",
+    urgency: "Comensal / Fisiológico",
+    photo: "assets/atlas/photos/uri_squamous_epith.jpg",
+    features: [
+      "Células MUITO GRANDES (40 a 60 µm), planas, poligonais/irregulares ('folhas secas dobradas'), com pequeno núcleo central redondo do tamanho de um linfócito."
+    ],
+    dontConfuse: "Células epiteliais tubulares renais (pequenas ~14 µm, redondas/colunares, patológicas!) ou células uroteliais de transição (caudadas/piriformes).",
+    clinical: "Revestem uretra distal e vagina. Numerosas células epiteliais escamosas + flora mista cocobacilar = CONTAMINAÇÃO VAGINAL / PERINEAL NA COLETA (não foi desprezado o 1º jato ou faltou higiene!). Se essa mesma urina for para urocultura, frequentemente dará crescimento polimicrobiano contaminado!",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#faf8f5"/><polygon points="60,42 135,34 166,68 145,112 72,108 46,76" fill="#efe6d5" stroke="#8c7853" stroke-width="2"/><circle cx="106" cy="74" r="8" fill="#735d38"/><text x="110" y="135" font-size="10" font-weight="bold" text-anchor="middle" fill="#735d38">Célula Grande Poligonal + Núcleo Central Pequeno</text><text x="110" y="149" font-size="8.5" text-anchor="middle" fill="#555">Se numerosas: indica contaminação vaginal/uretral</text></svg>`
+  },
+  {
+    id: "uri_epithelial_cast",
+    category: "Urinálise",
+    subcategory: "Cilindros e Células",
+    name: "Cilindro de Células Epiteliais Tubulares Renais",
+    stain: "Sedimento Urinário a Fresco — 40x",
+    urgency: "Patológico",
+    photo: "assets/atlas/photos/uri_epithelial_cast.jpg",
+    features: [
+      "Molde cilíndrico contendo células epiteliais tubulares renais descamadas (células arredondadas maiores que leucócitos com NÚCLEO ÚNICO redondo evidente, dispostas em fileiras)."
+    ],
+    dontConfuse: "Cilindro leucocitário (no cilindro leucocitário os núcleos dentro das células são multilobulados!).",
+    clinical: "Indica NECROSE TUBULAR AGUDA (NTA — isquêmica, desidratação grave, sepse ou nefrotoxicidade por anti-inflamatórios/aminoglicosídeos/contraste!), glomerulonefrite grave ou intoxicação por metais pesados.",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#f5f8fa"/><rect x="28" y="48" width="164" height="46" rx="22" fill="#e2e8f0" stroke="#475569" stroke-width="2"/><g fill="#f8fafc" stroke="#334155" stroke-width="1.5"><circle cx="58" cy="71" r="13"/><circle cx="92" cy="71" r="13"/><circle cx="126" cy="71" r="13"/><circle cx="160" cy="71" r="13"/></g><g fill="#1e293b"><circle cx="58" cy="71" r="5"/><circle cx="92" cy="71" r="5"/><circle cx="126" cy="71" r="5"/><circle cx="160" cy="71" r="5"/></g><text x="110" y="132" font-size="10" font-weight="bold" text-anchor="middle" fill="#1e293b">Células com Núcleo Único Redondo no Cilindro</text><text x="110" y="148" font-size="9" text-anchor="middle" fill="#b91c1c">Lesão / Necrose Tubular Aguda (NTA)</text></svg>`
+  },
+  {
+    id: "uri_fat_bodies",
+    category: "Urinálise",
+    subcategory: "Cilindros e Células",
+    name: "Corpos Ovais Gordurosos (Lipidúria)",
+    stain: "Sedimento Urinário a Fresco — 40x",
+    urgency: "Patológico",
+    photo: "assets/atlas/photos/uri_fat_bodies.jpg",
+    features: [
+      "Células tubulares renais ou macrófagos engurgitados de gotículas lipídicas redondas altamente refringentes/brilhantes ('cachos de pérolas brilhantes').",
+      "Sob luz polarizada exibem a clássica 'Cruz de Malta'."
+    ],
+    dontConfuse: "Gotículas de óleo/pomada vaginal contaminante (a pomada flutua fora de foco logo abaixo da lamínula e não está dentro de células nem associada a proteinúria +++!).",
+    clinical: "Achado clássico de SÍNDROME NEFRÓTICA (acompanhado de Proteinúria +++/++++ na tira, cilindros graxos/hialinos e edema!).",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#f8fafc"/><circle cx="110" cy="72" r="32" fill="#e2e8f0" stroke="#475569" stroke-width="2"/><g fill="#fef08a" stroke="#ca8a04" stroke-width="1.5"><circle cx="98" cy="60" r="8"/><circle cx="118" cy="58" r="9"/><circle cx="94" cy="78" r="9"/><circle cx="114" cy="79" r="10"/><circle cx="128" cy="74" r="6"/></g><text x="110" y="132" font-size="10" font-weight="bold" text-anchor="middle" fill="#a16207">Célula Repleta de Gotículas Lipídicas Refringentes</text><text x="110" y="148" font-size="9" text-anchor="middle" fill="#555">Síndrome Nefrótica (Proteinúria Maciça)</text></svg>`
+  },
+  {
+    id: "uri_amorphous_urate",
+    category: "Urinálise",
+    subcategory: "Cristais Urinários",
+    name: "Uratos Amorfos (pH Ácido)",
+    stain: "Sedimento Urinário a Fresco — 40x (pH ≤ 6,0)",
+    urgency: "Comensal / Fisiológico",
+    photo: "assets/atlas/photos/uri_amorphous_urate.jpg",
+    features: [
+      "Poeira/grânulos finos sem forma geométrica definida, de cor amarelada/acastanhada ao microscópio.",
+      "Macroscopicamente no tubo centrifugado: forma o famoso SEDIMENTO COR-DE-ROSA / TIJOLO ('pó de tijolo') quando a urina foi guardada na geladeira!"
+    ],
+    dontConfuse: "Bactérias cocos (uratos amorfos dissolvem completamente se você aquecer o tubo a 60 °C ou pingar NaOH diluído!).",
+    clinical: "Achado benigno muito comum em urinas ÁCIDAS concentradas ou refrigeradas (a refrigeração precipita uratos que escondem leucócitos e cilindros!).",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#fdf6f0"/><g fill="#c26d3a"><circle cx="65" cy="55" r="2.5"/><circle cx="72" cy="58" r="2"/><circle cx="68" cy="64" r="3"/><circle cx="95" cy="72" r="2.5"/><circle cx="102" cy="75" r="3"/><circle cx="108" cy="69" r="2"/><circle cx="115" cy="78" r="2.5"/><circle cx="140" cy="60" r="3"/><circle cx="146" cy="65" r="2"/><circle cx="136" cy="68" r="2.5"/><circle cx="84" cy="92" r="2.8"/><circle cx="90" cy="88" r="2"/><circle cx="128" cy="94" r="3"/></g><text x="110" y="130" font-size="10" font-weight="bold" text-anchor="middle" fill="#9a3412">Grânulos Amorfos + Sedimento Róseo/Tijolo</text><text x="110" y="147" font-size="9" text-anchor="middle" fill="#555">Urina Ácida (pH ≤ 6,0) • Dissolve a 60 °C</text></svg>`
+  },
+  {
+    id: "uri_amorphous_phos",
+    category: "Urinálise",
+    subcategory: "Cristais Urinários",
+    name: "Fosfatos Amorfos (pH Alcalino)",
+    stain: "Sedimento Urinário a Fresco — 40x (pH ≥ 7,0)",
+    urgency: "Comensal / Fisiológico",
+    photo: "assets/atlas/photos/uri_amorphous_phos.jpg",
+    features: [
+      "Morfologicamente parecidos com os uratos amorfos (tapete de grânulos finos sem forma geométrica), porém acinzentados/incolores e formam PRECIPITADO BRANCO no fundo do tubo!",
+      "Diferenciação imediata: ocorrem em URINA ALCALINA/NEUTRA e DISSOLVEM com 1 gota de Ácido Acético 2% (e NÃO dissolvem ao aquecer!)."
+    ],
+    dontConfuse: "Uratos amorfos (pH ácido, precipitado rosa) ou bacteriúria.",
+    clinical: "Comum após refeições (maré alcalina pós-prandial), dieta vegetariana ou urina mantida fora da geladeira.",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#f1f5f9"/><g fill="#64748b"><circle cx="65" cy="55" r="2.5"/><circle cx="72" cy="58" r="2"/><circle cx="68" cy="64" r="3"/><circle cx="95" cy="72" r="2.5"/><circle cx="102" cy="75" r="3"/><circle cx="108" cy="69" r="2"/><circle cx="115" cy="78" r="2.5"/><circle cx="140" cy="60" r="3"/><circle cx="146" cy="65" r="2"/><circle cx="136" cy="68" r="2.5"/><circle cx="84" cy="92" r="2.8"/><circle cx="128" cy="94" r="3"/></g><text x="110" y="130" font-size="10" font-weight="bold" text-anchor="middle" fill="#334155">Grânulos Acinzentados + Precipitado Branco</text><text x="110" y="147" font-size="9" text-anchor="middle" fill="#555">Urina Alcalina (pH ≥ 7,0) • Dissolve c/ Ác. Acético</text></svg>`
+  },
+  {
+    id: "uri_calcium_carb",
+    category: "Urinálise",
+    subcategory: "Cristais Urinários",
+    name: "Cristais de Carbonato de Cálcio",
+    stain: "Sedimento Urinário a Fresco — 40x (pH Alcalino)",
+    urgency: "Comensal / Fisiológico",
+    photo: "assets/atlas/photos/uri_calcium_carb.jpg",
+    features: [
+      "Pequenas esferas ou HALTERES ('dumbbells' / pares grudados) ou massas granulares radiadas em urina alcalina.",
+      "Ao pingar ácido acético, dissolvem produzindo EFERVESCÊNCIA (bolhas de CO₂)!"
+    ],
+    dontConfuse: "Oxalato de cálcio monoidratado em haltere (oxalato ocorre principalmente em urina ácida/neutra e NÃO faz bolhas de gás com ácido acético!).",
+    clinical: "Sem significado patológico próprio (dieta rica em vegetais/bicarbonato em urina alcalina).",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#f8fafc"/><g fill="#cbd5e1" stroke="#475569" stroke-width="2"><circle cx="72" cy="70" r="11"/><circle cx="92" cy="70" r="11"/><circle cx="145" cy="64" r="10"/><circle cx="145" cy="82" r="10"/></g><text x="110" y="130" font-size="10" font-weight="bold" text-anchor="middle" fill="#334155">Pequenos Halteres / Pares Esféricos</text><text x="110" y="147" font-size="9" text-anchor="middle" fill="#555">Urina Alcalina • Efervesce (CO₂) com ácido</text></svg>`
+  },
+  {
+    id: "uri_fungal_hyphae",
+    category: "Urinálise",
+    subcategory: "Cilindros e Células",
+    name: "Candida spp. com Pseudo-Hifas e Piócitos na Urina",
+    stain: "Sedimento Urinário a Fresco — 40x",
+    urgency: "Patológico",
+    photo: "assets/atlas/photos/uri_fungal_hyphae.jpg",
+    features: [
+      "Blastoconídios ovais refringentes em brotamento (gemulação) formando cadeias alongadas tubulares chamadas PSEUDO-HIFAS!",
+      "Frequentemente associadas a Glicosúria +++ na tira reativa (o açúcar na urina alimenta a Candida!)."
+    ],
+    dontConfuse: "Cilindros hialinos ou muco (as pseudo-hifas são ramificadas, finas, refringentes e brotam de células ovais!).",
+    clinical: "Muito comum em pacientes com DIABETES DESCOMPENSADO na UBS, mulheres com candidíase vulvovaginal (contaminação ou infecção associada) e pacientes pós-antibioticoterapia prolongada ou cateter vesical.",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#f4fbf7"/><g fill="#d1fae5" stroke="#047857" stroke-width="2"><ellipse cx="62" cy="86" rx="10" ry="7" transform="rotate(-25 62 86)"/><ellipse cx="82" cy="76" rx="13" ry="6" transform="rotate(-25 82 76)"/><ellipse cx="106" cy="65" rx="15" ry="6" transform="rotate(-25 106 65)"/><ellipse cx="132" cy="53" rx="14" ry="6" transform="rotate(-25 132 53)"/><ellipse cx="118" cy="80" rx="9" ry="6" transform="rotate(20 118 80)"/><ellipse cx="156" cy="86" rx="8" ry="10"/><ellipse cx="163" cy="72" rx="5" ry="6"/></g><text x="110" y="132" font-size="10" font-weight="bold" text-anchor="middle" fill="#065f46">Leveduras Brotando + Pseudo-Hifas</text><text x="110" y="148" font-size="9" text-anchor="middle" fill="#555">Checar Glicosúria (Diabetes) ou Candidíase Vaginal</text></svg>`
+  },
+  {
+    id: "uri_trichomonas",
+    category: "Urinálise",
+    subcategory: "Cilindros e Células",
+    name: "Trichomonas vaginalis no Sedimento Urinário",
+    stain: "Sedimento a Fresco Recém-Coletado — 40x",
+    urgency: "Patológico",
+    photo: "assets/atlas/photos/uri_trichomonas.jpg",
+    features: [
+      "Protozoário piriforme ('formato de pera' ~15 µm, pouco maior que um piócito).",
+      "Na urina FRESCA (< 1h): movimento rápido, espasmódico/giratório inconfundível pelos 4 flagelos anteriores + membrana ondulante lateral!",
+      "ATENÇÃO: Quando a urina esfria ou envelhece, o Trichomonas MORRE, fica redondo/imóvel e parece exatamente um leucócito!"
+    ],
+    dontConfuse: "Leucócito ou célula epitelial profunda! Só libere Trichomonas na urina se visualizar claramente a MOTILIDADE FLAGELAR / MEMBRANA ONDULANTE!",
+    clinical: "Tricomoníase (IST — vaginite com corrimento amarelo-esverdeado bolhoso em mulheres ou uretrite no homem; exige tratamento do paciente e parceria sexual na UBS!).",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#f5f9fc"/><path d="M90 54 C118 44, 142 64, 148 76 C142 88, 118 106, 90 96 C74 90, 74 60, 90 54 Z" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/><ellipse cx="102" cy="75" rx="10" ry="7" fill="#075985"/><line x1="76" y1="75" x2="164" y2="75" stroke="#0369a1" stroke-width="2"/><path d="M77 68 C58 52, 52 44, 42 48 M76 73 C56 66, 48 64, 38 70 M77 79 C56 86, 48 92, 40 96" fill="none" stroke="#0284c7" stroke-width="1.6"/><path d="M95 52 Q108 40 120 53 Q132 65 142 58" fill="none" stroke="#0284c7" stroke-width="2"/><text x="110" y="132" font-size="10" font-weight="bold" text-anchor="middle" fill="#0369a1">Piriforme + Flagelos + Membrana Ondulante</text><text x="110" y="148" font-size="9" font-weight="bold" text-anchor="middle" fill="#b91c1c">Só liberar se observar MOTILIDADE ativa!</text></svg>`
+  },
+
+  // ==================== EXPANSÃO PARASITOLOGIA (+9) ====================
+  {
+    id: "par_giardia_troph",
+    category: "Parasitologia",
+    subcategory: "Protozoários (Trofozoítos e Coccídios)",
+    name: "Trofozoíto de Giardia duodenalis",
+    stain: "Exame Direto a Fresco (Salina / Coloração) — 40x e 100x",
+    urgency: "Patológico",
+    photo: "assets/atlas/photos/par_giardia_troph.jpg",
+    features: [
+      "Formato inconfundível de PIPA / GOTA / CORUJA (~15 × 9 µm), simetria bilateral.",
+      "DOIS NÚCLEOS anteriores simétricos dentro do disco suctorial ('dois olhinhos olhando para você') + 4 pares de flagelos.",
+      "No exame direto com salina de fezes líquidas frescas (< 30 min): movimento em 'queda de folha seca'."
+    ],
+    dontConfuse: "Trichomonas hominis (comensal fecal que tem apenas 1 núcleo e membrana ondulante, movimento contínuo errático).",
+    clinical: "Indica giardíase aguda com trânsito intestinal acelerado (fezes diarreicas aquosas onde não houve tempo de encistar no cólon!).",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#fdf8ec"/><path d="M110 28 C144 28, 146 72, 110 116 C74 72, 76 28, 110 28 Z" fill="#f3d58d" stroke="#7a5311" stroke-width="2.5"/><circle cx="98" cy="54" r="8" fill="#fff5d6" stroke="#634108" stroke-width="1.8"/><circle cx="98" cy="54" r="3" fill="#4f3204"/><circle cx="122" cy="54" r="8" fill="#fff5d6" stroke="#634108" stroke-width="1.8"/><circle cx="122" cy="54" r="3" fill="#4f3204"/><line x1="110" y1="36" x2="110" y2="128" stroke="#634108" stroke-width="1.8"/><path d="M100 76 Q110 83 120 75" fill="none" stroke="#634108" stroke-width="2.5"/><text x="110" y="146" font-size="10" font-weight="bold" text-anchor="middle" fill="#634108">Simetria em "Pipa / Coruja" + 2 Núcleos</text></svg>`
+  },
+  {
+    id: "par_ehist_troph",
+    category: "Parasitologia",
+    subcategory: "Protozoários (Trofozoítos e Coccídios)",
+    name: "Trofozoíto de Entamoeba histolytica (Eritrofagocitose)",
+    stain: "Fezes Disentéricas Frescas / Tricrômico — 100x",
+    urgency: "Crítico / Alerta",
+    photo: "assets/atlas/photos/par_ehist_troph.jpg",
+    features: [
+      "Forma ameboide pleomórfica (20–40 µm) com 1 único núcleo de cariossoma CENTRAL.",
+      "ACHADO PATOGNOMÔNICO: Presença de HEMÁCIAS FAGOCITADAS intactas dentro do citoplasma do trofozoíto!"
+    ],
+    dontConfuse: "Macrófagos fecais em colite bacteriana (macrófagos têm núcleo grande irregular sem o anel fino e cariossoma puntiforme central de Entamoeba!).",
+    clinical: "ÚNICA situação em microscopia óptica na qual se pode afirmar categoricamente Entamoeba histolytica PATOGÊNICA INVASIVA (disenteria amebiana / colite amebiana) sem precisar liberar 'complexo E. histolytica/E. dispar'!",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#fdf6f6"/><path d="M65 56 C82 32, 138 34, 154 54 C172 76, 152 108, 122 106 C92 104, 72 114, 58 92 C48 76, 54 68, 65 56 Z" fill="#e2d4e8" stroke="#6b3fa0" stroke-width="2.4"/><circle cx="92" cy="66" r="12" fill="#f5eef8" stroke="#4a2378" stroke-width="2" stroke-dasharray="2,1.2"/><circle cx="92" cy="66" r="2.5" fill="#4a2378"/><circle cx="126" cy="62" r="7.5" fill="#dc2626"/><circle cx="136" cy="80" r="7.5" fill="#dc2626"/><circle cx="118" cy="86" r="7.5" fill="#dc2626"/><text x="110" y="133" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#b91c1c">1 Núcleo Central + Hemácias Fagocitadas</text><text x="110" y="148" font-size="8.8" text-anchor="middle" fill="#444">Fecha diagnóstico de E. histolytica invasiva!</text></svg>`
+  },
+  {
+    id: "par_iodamoeba",
+    category: "Parasitologia",
+    subcategory: "Protozoários (Cistos)",
+    name: "Cisto de Iodamoeba bütschlii (Comensal)",
+    stain: "Lugol Parasitológico — 40x",
+    urgency: "Comensal / Fisiológico",
+    photo: "assets/atlas/photos/par_iodamoeba.jpg",
+    features: [
+      "Oval ou piriforme/irregular (10 a 15 µm) contendo APENAS 1 NÚCLEO com grande cariossoma excêntrico.",
+      "Marca registrada no Lugol: GRANDE VACÚOLO DE GLICOGÊNIO bem delimitado que se cora intensamente de MARROM-AVERMELHADO ESCURO ('mancha de iodo')!"
+    ],
+    dontConfuse: "Cisto uninucleado jovem de E. histolytica (em E. histolytica o glicogênio é difuso e o cariossoma é pequeno e central).",
+    clinical: "Ameba comensal não patogênica — relatar no laudo como marcador de contaminação fecal-oral da água/alimentos.",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#fdf8ec"/><ellipse cx="110" cy="72" rx="38" ry="34" fill="#edd08a" stroke="#7a5311" stroke-width="2.5"/><ellipse cx="104" cy="78" rx="20" ry="16" fill="#7c2d12"/><circle cx="126" cy="52" r="8" fill="#fff5d6" stroke="#634108" stroke-width="1.6"/><circle cx="128" cy="54" r="3.5" fill="#4f3204"/><text x="110" y="133" font-size="10" font-weight="bold" text-anchor="middle" fill="#7c2d12">1 Núcleo + Grande Vacúolo Marrom no Lugol</text><text x="110" y="148" font-size="9" text-anchor="middle" fill="#555">Comensal (Relatar no laudo)</text></svg>`
+  },
+  {
+    id: "par_blastocystis",
+    category: "Parasitologia",
+    subcategory: "Protozoários (Cistos)",
+    name: "Blastocystis spp. (Forma Vacuolar)",
+    stain: "Salina / Lugol — 40x",
+    urgency: "Comensal / Fisiológico",
+    photo: "assets/atlas/photos/par_blastocystis.jpg",
+    features: [
+      "Esférico de tamanho muito variável (6 a 30 µm).",
+      "Grande CORPO CENTRAL (vacúolo) transparente/refringente ocupando 80–90% da célula, empurrando o citoplasma e 2 a 4 pequenos núcleos brilhantes para um ANEL FINO PERIFÉRICO ('anel de formatura com pedrinhas na borda')."
+    ],
+    dontConfuse: "Gotícula de gordura ou levedura (a gordura não tem anel citoplasmático periférico com grânulos nucleares nos polos!).",
+    clinical: "Eucarioto anaeróbio extremante frequente na rotina da UBS. Relatar semiquantitativamente (raros/moderados/numerosos); a maioria dos infectologistas só trata se numeroso em paciente sintomático após excluir outros patógenos.",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#f8fafc"/><circle cx="110" cy="72" r="36" fill="#cbd5e1" stroke="#475569" stroke-width="2.4"/><circle cx="110" cy="72" r="29" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/><g fill="#1e293b"><circle cx="110" cy="39" r="3"/><circle cx="142" cy="72" r="3"/><circle cx="110" cy="105" r="3"/><circle cx="78" cy="72" r="3"/></g><text x="110" y="133" font-size="10" font-weight="bold" text-anchor="middle" fill="#334155">Grande Vacúolo Central + Anel Periférico</text><text x="110" y="148" font-size="9" text-anchor="middle" fill="#555">Núcleos pontuais empurrados para a borda</text></svg>`
+  },
+  {
+    id: "par_cryptosporidium",
+    category: "Parasitologia",
+    subcategory: "Protozoários (Trofozoítos e Coccídios)",
+    name: "Oocistos de Cryptosporidium spp. (Ziehl-Neelsen Modificado)",
+    stain: "Kinyoun / Ziehl-Neelsen Modificado Fecal — 100x",
+    urgency: "Patológico",
+    photo: "assets/atlas/photos/par_cryptosporidium.jpg",
+    features: [
+      "Oocistos esféricos MUITO PEQUENOS (4 a 6 µm — menores que uma hemácia!), que passam invisíveis no Hoffman/Lugol comum!",
+      "Na coloração álcool-ácido resistente (Ziehl-Neelsen modificado a frio/quente): coram-se em ROSA-CHOQUE / VERMELHO-VIVO brilhante contra o fundo azul de metileno!"
+    ],
+    dontConfuse: "Leveduras fecais (as leveduras NÃO são álcool-ácido resistentes e ficam AZUIS pelo azul de metileno!).",
+    clinical: "Importante causa de diarreia aquosa persistente (> 14 dias) em crianças de creches (surtos hídricos — resiste ao cloro da água!) e diarreia crônica grave em pacientes HIV+ / imunossuprimidos! *Nota: Cyclospora cayetanensis também é ácido-resistente, porém tem o DOBRO do tamanho (8–10 µm).* ",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#dbeafe"/><g fill="#e11d48" stroke="#881337" stroke-width="1.5"><circle cx="72" cy="64" r="10"/><circle cx="112" cy="82" r="10"/><circle cx="144" cy="56" r="10"/><circle cx="152" cy="92" r="10"/></g><text x="110" y="132" font-size="10" font-weight="bold" text-anchor="middle" fill="#be123c">Esferas Rosa-Choque (4–6 µm) em Fundo Azul</text><text x="110" y="148" font-size="8.8" text-anchor="middle" fill="#1e3a8a">Exige Ziehl-Neelsen Modificado (Pedido específico!)</text></svg>`
+  },
+  {
+    id: "par_cystoisospora",
+    category: "Parasitologia",
+    subcategory: "Protozoários (Trofozoítos e Coccídios)",
+    name: "Oocisto de Cystoisospora (Isospora) belli",
+    stain: "Exame a Fresco / Faust / Ziehl-Neelsen Modificado — 40x",
+    urgency: "Patológico",
+    photo: "assets/atlas/photos/par_cystoisospora.jpg",
+    features: [
+      "Oocisto elipsoide/oval alongado GRANDE (25 a 33 × 12–15 µm) com extremidades levemente afuniladas ('formato de garrafa/fuso'), parede dupla lisa e hialina transparente.",
+      "Nas fezes frescas contém 1 massa granular redonda central (esporoblasto); em fezes > 24h divide-se em 2 esporoblastos. Também é ácido-resistente (vermelho no Ziehl)!"
+    ],
+    dontConfuse: "Ovo de ancilostomídeo (ancilostomídeo tem o dobro do tamanho ~60 µm, polos largos arredondados e 4–8 blastômeros!).",
+    clinical: "Cistoisosporíase (diarreia aquosa com eosinofilia — único protozoário intestinal que costuma causar EOSINOFILIA e cristais de Charcot-Leyden nas fezes! Muito relevante em pacientes HIV+ na UBS).",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#f8fafc"/><path d="M56 72 C72 42, 148 42, 164 72 C148 102, 72 102, 56 72 Z" fill="#ffffff" stroke="#475569" stroke-width="2.2"/><circle cx="110" cy="72" r="15" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/><text x="110" y="132" font-size="10" font-weight="bold" text-anchor="middle" fill="#334155">Elipsoide Transparente (~30 µm) + 1–2 Esporoblastos</text><text x="110" y="148" font-size="9" text-anchor="middle" fill="#555">Protozoário que cursa com eosinofilia / HIV</text></svg>`
+  },
+  {
+    id: "par_balantidium",
+    category: "Parasitologia",
+    subcategory: "Protozoários (Trofozoítos e Coccídios)",
+    name: "Balantidium coli (Único Protozoário Ciliado Humano)",
+    stain: "Exame Direto / HPJ — 10x e 40x",
+    urgency: "Patológico",
+    photo: "assets/atlas/photos/par_balantidium.jpg",
+    features: [
+      "GIGANTE para um protozoário (50 a 100+ µm — visível já no aumento de 10x!).",
+      "Superfície inteiramente recoberta por fileiras de CÍLIOS curtos vibrantes, citóstoma anterior afunilado e um enorme MACRONÚCLEO EM FORMA DE FEIJÃO / RIM no interior!"
+    ],
+    dontConfuse: "Ciliados de vida livre da água da torneira ou água do vaso sanitário (se o paciente pescou as fezes do vaso sanitário!).",
+    clinical: "Balantidíase (disenteria/colite ulcerativa associada a contato rural com SUÍNOS / porcos!).",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#f8faf5"/><ellipse cx="110" cy="72" rx="46" ry="34" fill="#d9e6c3" stroke="#4a6b22" stroke-width="3" stroke-dasharray="2,3"/><path d="M92 62 C92 50, 128 52, 128 70 C128 88, 92 88, 96 74 C98 66, 112 68, 92 62 Z" fill="#3f6212"/><polygon points="64,68 80,64 78,76" fill="#f8faf5"/><text x="110" y="132" font-size="10" font-weight="bold" text-anchor="middle" fill="#3f6212">Gigante Ciliado + Macronúcleo em "Feijão"</text><text x="110" y="148" font-size="9" text-anchor="middle" fill="#555">Epidemiologia rural: contato com suínos</text></svg>`
+  },
+  {
+    id: "par_hdiminuta",
+    category: "Parasitologia",
+    subcategory: "Helmintos (Ovos e Larvas)",
+    name: "Ovo de Hymenolepis diminuta (Diferencial de H. nana!)",
+    stain: "HPJ (Hoffman) — 10x e 40x",
+    urgency: "Patológico",
+    photo: "assets/atlas/photos/par_hdiminuta.jpg",
+    features: [
+      "Esférico GRANDE (70 a 80 µm — quase o dobro do H. nana!), coloração AMARELO-ACASTANHADA pela bile, casca externa espessa.",
+      "Tem o embrião hexacanto central com 6 acúleos (3 pares de ganchos) em leque, MAS NÃO POSSUI FILAMENTOS POLARES nem mamelões polares ('ovo frito sem filamentos')!"
+    ],
+    dontConfuse: "Hymenolepis nana (H. nana é menor ~40 µm, INCOLOR/transparente e TEM filamentos polares saindo dos polos da membrana interna!).",
+    clinical: "Zoonose acidental (ingestão acidental de pequenos insetos/carunchos de cereais/farinhas contaminados por fezes de roedores, principalmente em crianças).",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#fdf8ec"/><circle cx="110" cy="70" r="38" fill="#eab308" fill-opacity="0.38" stroke="#854d0e" stroke-width="3.5"/><circle cx="110" cy="70" r="20" fill="#fef08a" stroke="#854d0e" stroke-width="1.8"/><g stroke="#713f12" stroke-width="2"><line x1="103" y1="66" x2="105" y2="74"/><line x1="110" y1="65" x2="110" y2="75"/><line x1="117" y1="66" x2="115" y2="74"/></g><text x="110" y="132" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#854d0e">Grande (75 µm) • Amarelado • SEM Filamentos Polares!</text><text x="110" y="148" font-size="9" text-anchor="middle" fill="#555">Possui os 6 acúleos centrais (3 pares)</text></svg>`
+  },
+  {
+    id: "par_fasciola",
+    category: "Parasitologia",
+    subcategory: "Helmintos (Ovos e Larvas)",
+    name: "Ovo Operculado de Fasciola hepatica",
+    stain: "HPJ (Hoffman / Sedimentação) — 10x",
+    urgency: "Patológico",
+    photo: "assets/atlas/photos/par_fasciola.jpg",
+    features: [
+      "O MAIOR ovo da parasitologia fecal humana (130 a 150 × 65–90 µm!), elipsoide largo amarelo-dourado.",
+      "SEM espinho (diferente do Schistosoma!) e dotado de um OPÉRCULO ('tampinha') discreto em um dos polos, interior cheio de células vitelinas granulares."
+    ],
+    dontConfuse: "Falso parasitismo alimentar (se o paciente comeu bife de FÍGADO BOVINO infectado no dia anterior, ovos mortos passam nas fezes! Repetir após 3 dias de dieta sem fígado!).",
+    clinical: "Fasciolíase hepática (ingestão de agrião/folhas aquáticas cruas de áreas de criação bovina/ovina; cursa com dor em hipocôndrio direito, hepatomegalia e hipereosinofilia intensa).",
+    svg: `<svg viewBox="0 0 220 160" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="160" rx="12" fill="#fdf8ec"/><ellipse cx="110" cy="72" rx="54" ry="34" fill="#e6be70" stroke="#7a5311" stroke-width="2.6"/><line x1="154" y1="53" x2="154" y2="91" stroke="#7a5311" stroke-width="2" stroke-dasharray="3,2"/><text x="110" y="132" font-size="10" font-weight="bold" text-anchor="middle" fill="#7a5311">Ovo Gigante (~140 µm) + Opérculo Polar ("Tampinha")</text><text x="110" y="148" font-size="8.8" text-anchor="middle" fill="#555">Sem espinho • Pesado (Só sedimentação / HPJ)</text></svg>`
   }
 ];
