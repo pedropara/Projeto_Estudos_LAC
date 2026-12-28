@@ -1,0 +1,10 @@
+{
+  "name": "Portal LAC — Estudos, Atlas e POPs",
+  "short_name": "Portal LAC",
+  "description": "Guia de atualização, Atlas de Microscopia, POPs RDC 978/2025, Simulados e Calculadoras de Bancada para Análises Clínicas.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f766e",
+  "lang": "pt-BR"
+}

@@ -1,0 +1,258 @@
+{
+  "hem_sickle": {
+    "path": "assets/atlas/photos/hem_sickle.jpg",
+    "source_title": "File:Sickle cell 01.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sickle_cell_01.jpg",
+    "artist": "The National Heart, Lung, and Blood Institute (NHLBI)",
+    "license": "Public domain",
+    "bytes": 102589
+  },
+  "hem_schistocyte": {
+    "path": "assets/atlas/photos/hem_schistocyte.jpg",
+    "source_title": "File:Blood smear with typical schistocytes in TTP marked in blue 1.tif",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Blood_smear_with_typical_schistocytes_in_TTP_marked_in_blue_1.tif",
+    "artist": "Central Hematology Laboratory Hemostasis Research Laboratory Bern University Hos",
+    "license": "CC BY-SA 4.0",
+    "bytes": 21813
+  },
+  "hem_target": {
+    "path": "assets/atlas/photos/hem_target.jpg",
+    "source_title": "File:Target cells and spherocytes.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Target_cells_and_spherocytes.jpg",
+    "artist": "Dr Graham Beards",
+    "license": "CC BY-SA 3.0",
+    "bytes": 170834
+  },
+  "hem_spherocyte": {
+    "path": "assets/atlas/photos/hem_spherocyte.jpg",
+    "source_title": "File:Hereditary Spherocytosis smear 2010-03-17.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hereditary_Spherocytosis_smear_2010-03-17.JPG",
+    "artist": "Paulo Henrique Orlandi Mourao",
+    "license": "CC BY-SA 3.0",
+    "bytes": 126305
+  },
+  "hem_dacrocyte": {
+    "path": "assets/atlas/photos/hem_dacrocyte.jpg",
+    "source_title": "File:Teardrop Cells smear 2009-09-22.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Teardrop_Cells_smear_2009-09-22.JPG",
+    "artist": "Paulo Henrique Orlandi Mourao",
+    "license": "CC BY-SA 3.0",
+    "bytes": 127791
+  },
+  "hem_hyperseg": {
+    "path": "assets/atlas/photos/hem_hyperseg.jpg",
+    "source_title": "File:Hypersegmented Neutrophils (36831145373).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hypersegmented_Neutrophils_(36831145373).jpg",
+    "artist": "Ed Uthman from Houston, TX, USA",
+    "license": "CC BY 2.0",
+    "bytes": 65775
+  },
+  "hem_reactive_lymph": {
+    "path": "assets/atlas/photos/hem_reactive_lymph.jpg",
+    "source_title": "File:Reactive lymphocyte closeup.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Reactive_lymphocyte_closeup.JPG",
+    "artist": "Bobjgalindo",
+    "license": "CC BY-SA 4.0",
+    "bytes": 62881
+  },
+  "hem_blast_auer": {
+    "path": "assets/atlas/photos/hem_blast_auer.jpg",
+    "source_title": "File:Myeloblast with Auer rod.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Myeloblast_with_Auer_rod.jpg",
+    "artist": "The Armed Forces Institute of Pathology (AFIP)",
+    "license": "Public domain",
+    "bytes": 9209
+  },
+  "hem_nrbc": {
+    "path": "assets/atlas/photos/hem_nrbc.jpg",
+    "source_title": "File:Nucleated red cells.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nucleated_red_cells.jpg",
+    "artist": "Osaretin",
+    "license": "CC BY-SA 4.0",
+    "bytes": 156529
+  },
+  "hem_rouleaux": {
+    "path": "assets/atlas/photos/hem_rouleaux.jpg",
+    "source_title": "File:Multiple myeloma peripheral blood morphology - rouleaux, background staining and plasma cell.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Multiple_myeloma_peripheral_blood_morphology_-_rouleaux,_background_staining_and_plasma_cell.jpg",
+    "artist": "SpicyMilkBoy",
+    "license": "CC BY-SA 4.0",
+    "bytes": 67216
+  },
+  "uri_caox": {
+    "path": "assets/atlas/photos/uri_caox.jpg",
+    "source_title": "File:Calcium oxalate crystals in Urine Microscopy.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Calcium_oxalate_crystals_in_Urine_Microscopy.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY-SA 4.0",
+    "bytes": 61706
+  },
+  "uri_struvite": {
+    "path": "assets/atlas/photos/uri_struvite.jpg",
+    "source_title": "File:Struvite crystals (urine) - Strüvit kristalleri (idrar) - 01.png",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Struvite_crystals_(urine)_-_Str%C3%BCvit_kristalleri_(idrar)_-_01.png",
+    "artist": "Doruk Salancı",
+    "license": "CC BY-SA 3.0",
+    "bytes": 520899
+  },
+  "uri_uric": {
+    "path": "assets/atlas/photos/uri_uric.jpg",
+    "source_title": "File:Uric acid crystals in urine sediment.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Uric_acid_crystals_in_urine_sediment.jpg",
+    "artist": "Iqbal Osman",
+    "license": "CC BY 2.0",
+    "bytes": 90825
+  },
+  "uri_cystine": {
+    "path": "assets/atlas/photos/uri_cystine.jpg",
+    "source_title": "File:Cystine Crystals in Canine Urine Sediment.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cystine_Crystals_in_Canine_Urine_Sediment.jpg",
+    "artist": "Lance Wheeler",
+    "license": "CC BY-SA 4.0",
+    "bytes": 52484
+  },
+  "uri_cholesterol": {
+    "path": "assets/atlas/photos/uri_cholesterol.jpg",
+    "source_title": "File:Cholesterol crystals found during urine microscopy.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cholesterol_crystals_found_during_urine_microscopy.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY-SA 4.0",
+    "bytes": 88882
+  },
+  "uri_biurate": {
+    "path": "assets/atlas/photos/uri_biurate.jpg",
+    "source_title": "File:Ammonium biurate crystals found during Urine Microscopy.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ammonium_biurate_crystals_found_during_Urine_Microscopy.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY-SA 4.0",
+    "bytes": 65215
+  },
+  "uri_hyaline_cast": {
+    "path": "assets/atlas/photos/uri_hyaline_cast.jpg",
+    "source_title": "File:Hyaline Cast in Urine Microscopy.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hyaline_Cast_in_Urine_Microscopy.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY-SA 4.0",
+    "bytes": 71276
+  },
+  "uri_granular_cast": {
+    "path": "assets/atlas/photos/uri_granular_cast.jpg",
+    "source_title": "File:Granular Casts in Urine Microscopy.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Granular_Casts_in_Urine_Microscopy.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY 4.0",
+    "bytes": 70417
+  },
+  "uri_heme_cast": {
+    "path": "assets/atlas/photos/uri_heme_cast.jpg",
+    "source_title": "File:WBC cast in urine.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:WBC_cast_in_urine.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY-SA 4.0",
+    "bytes": 65677
+  },
+  "uri_fatty_cast": {
+    "path": "assets/atlas/photos/uri_fatty_cast.jpg",
+    "source_title": "File:RBCs and Yeasts in Urine Microscopy.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:RBCs_and_Yeasts_in_Urine_Microscopy.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY-SA 4.0",
+    "bytes": 140908
+  },
+  "par_giardia": {
+    "path": "assets/atlas/photos/par_giardia.jpg",
+    "source_title": "File:Giardia lamblia x40mag (1)UK NEQAS (7686938968).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Giardia_lamblia_x40mag_(1)UK_NEQAS_(7686938968).jpg",
+    "artist": "Vivien Rolfe",
+    "license": "CC BY-SA 2.0",
+    "bytes": 101817
+  },
+  "par_ehist": {
+    "path": "assets/atlas/photos/par_ehist.jpg",
+    "source_title": "File:Ehistdisp cyst wtmt.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ehistdisp_cyst_wtmt.jpg",
+    "artist": "CDC’s Division of Parasitic Diseases",
+    "license": "Public domain",
+    "bytes": 14308
+  },
+  "par_ecoli": {
+    "path": "assets/atlas/photos/par_ecoli.jpg",
+    "source_title": "File:Entaemoeba coli cyst 6 nuclei.png",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Entaemoeba_coli_cyst_6_nuclei.png",
+    "artist": "Blueiridium",
+    "license": "CC BY-SA 3.0",
+    "bytes": 54347
+  },
+  "par_ascaris_fert": {
+    "path": "assets/atlas/photos/par_ascaris_fert.jpg",
+    "source_title": "File:Ascaris lumbricoides4.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ascaris_lumbricoides4.jpg",
+    "artist": "J3D3",
+    "license": "CC BY-SA 3.0",
+    "bytes": 124308
+  },
+  "par_ascaris_infert": {
+    "path": "assets/atlas/photos/par_ascaris_infert.jpg",
+    "source_title": "File:Ascaris lumbricoides non-fertile egg.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ascaris_lumbricoides_non-fertile_egg.jpg",
+    "artist": "GrahamColm",
+    "license": "CC BY-SA 3.0",
+    "bytes": 239301
+  },
+  "par_trichuris": {
+    "path": "assets/atlas/photos/par_trichuris.jpg",
+    "source_title": "File:Egg of Trichura trichuris 2014-05-30 17-04.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Egg_of_Trichura_trichuris_2014-05-30_17-04.jpg",
+    "artist": "User:Ara015",
+    "license": "CC BY-SA 3.0",
+    "bytes": 4295
+  },
+  "par_hookworm": {
+    "path": "assets/atlas/photos/par_hookworm.jpg",
+    "source_title": "File:Hookworm egg.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hookworm_egg.jpg",
+    "artist": "Microrao",
+    "license": "CC BY-SA 4.0",
+    "bytes": 299149
+  },
+  "par_schisto": {
+    "path": "assets/atlas/photos/par_schisto.jpg",
+    "source_title": "File:Schistosoma mansoni egg 4841 lores.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Schistosoma_mansoni_egg_4841_lores.jpg",
+    "artist": "Wikimedia Commons",
+    "license": "Public domain",
+    "bytes": 27800
+  },
+  "par_taenia": {
+    "path": "assets/atlas/photos/par_taenia.jpg",
+    "source_title": "File:Egg of tapeworm in feces microscopy.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Egg_of_tapeworm_in_feces_microscopy.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY-SA 4.0",
+    "bytes": 68991
+  },
+  "par_hnana": {
+    "path": "assets/atlas/photos/par_hnana.jpg",
+    "source_title": "File:Egg of Hymenolepis nana.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Egg_of_Hymenolepis_nana.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY-SA 4.0",
+    "bytes": 77000
+  },
+  "par_enterobius": {
+    "path": "assets/atlas/photos/par_enterobius.jpg",
+    "source_title": "File:Egg of Enterobius vermicularis.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Egg_of_Enterobius_vermicularis.jpg",
+    "artist": "Ajay Kumar Chaurasiya",
+    "license": "CC BY 4.0",
+    "bytes": 58816
+  },
+  "par_strongyloides": {
+    "path": "assets/atlas/photos/par_strongyloides.jpg",
+    "source_title": "File:Strongyl larva1 DPDx.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Strongyl_larva1_DPDx.jpg",
+    "artist": "Wikimedia Commons",
+    "license": "Public domain",
+    "bytes": 36537
+  }
+}

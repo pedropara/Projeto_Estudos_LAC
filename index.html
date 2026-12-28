@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem("color-scheme") ?? "light dark";
+    } catch {}
+  </script>
+  <title>Portal LAC — Estudos, Atlas de Microscopia, POPs (RDC 978/2025) e Bancada</title>
+  <meta name="description" content="Portal completo de estudo, atualização e consulta rápida para farmacêutico em Laboratório de Análises Clínicas (Centro de Saúde Municipal / SUS).">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand-title">
+        <span class="brand-badge">LAC • SUS</span>
+        <div>
+          <h1>Portal de Análises Clínicas &amp; Bancada</h1>
+          <p>Atualização 2026 • RDC 978/2025 • BrCAST • Atlas • POPs • Calculadoras</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <input type="search" id="globalSearchInput" class="global-search" placeholder="Buscar tema e teclar Enter..." aria-label="Buscar em todo o material">
+        <button type="button" id="themeToggleBtn" class="btn">🌙 Modo Escuro</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Seções principais do portal">
+    <ul class="nav-list">
+      <li><button type="button" class="nav-btn" data-view="modulos" aria-current="page"><span>📚</span><span>Módulos</span></button></li>
+      <li><button type="button" class="nav-btn" data-view="atlas"><span>🔬</span><span>Atlas Visual</span></button></li>
+      <li><button type="button" class="nav-btn" data-view="pops"><span>📋</span><span>POPs &amp; Fichas</span></button></li>
+      <li><button type="button" class="nav-btn" data-view="flashcards"><span>🧠</span><span>Flashcards</span></button></li>
+      <li><button type="button" class="nav-btn" data-view="simulados"><span>🩺</span><span>Simulados</span></button></li>
+      <li><button type="button" class="nav-btn" data-view="calculadoras"><span>🧮</span><span>Calculadoras</span></button></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <!-- 1. MÓDULOS DE ESTUDO E ATUALIZAÇÃO -->
+    <section id="view-modulos" class="view-section" aria-label="Módulos de estudo">
+      <div class="reader-grid">
+        <aside class="doc-sidebar" aria-label="Lista de módulos de estudo">
+          <h2 style="font-size:0.95rem;margin:0 0 0.6rem;color:var(--muted)">Guias de Estudo (00 a 08)</h2>
+          <ul id="modulosList" class="doc-list"></ul>
+        </aside>
+        <article class="doc-viewer">
+          <div class="doc-toolbar">
+            <code id="moduloPathBadge">00_O_Que_Mudou_Ultimos_10_Anos.md</code>
+            <button type="button" id="printModuloBtn" class="btn">🖨 Imprimir / PDF</button>
+          </div>
+          <div id="moduloContent" class="md-body"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. ATLAS VISUAL DE MICROSCOPIA -->
+    <section id="view-atlas" class="view-section" hidden aria-label="Atlas visual de microscopia">
+      <div class="card-box">
+        <div class="atlas-controls">
+          <div>
+            <h2 style="margin:0;font-size:1.25rem">Atlas de Microscopia: Foto Real + Esquema Didático</h2>
+            <p style="margin:0.2rem 0 0;font-size:0.86rem;color:var(--muted)">Toque em qualquer imagem para ampliar e revisar os diagnósticos diferenciais. Use o <strong>Modo Treino Cego</strong> para testar seu olho!</p>
+          </div>
+          <button type="button" id="blindModeBtn" class="btn btn-primary" aria-pressed="false">🎯 Modo Treino Cego (Ocultar Nomes)</button>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:0.65rem;align-items:center;justify-content:space-between">
+          <div class="chip-bar" style="margin:0">
+            <button type="button" class="chip" data-atlas-cat="Todos" aria-pressed="true">Todos (33)</button>
+            <button type="button" class="chip" data-atlas-cat="Hematologia" aria-pressed="false">🩸 Hematologia (11)</button>
+            <button type="button" class="chip" data-atlas-cat="Urinálise" aria-pressed="false">🧪 Urinálise (10)</button>
+            <button type="button" class="chip" data-atlas-cat="Parasitologia" aria-pressed="false">🦠 Exames de Fezes (12)</button>
+          </div>
+          <input type="search" id="atlasSearchInput" class="global-search" placeholder="Filtrar célula, cristal, ovo..." aria-label="Filtrar itens do atlas">
+        </div>
+      </div>
+      <div id="atlasGrid" class="atlas-grid"></div>
+    </section>
+
+    <!-- 3. POPs E FICHAS DE BANCADA (RDC 978/2025) -->
+    <section id="view-pops" class="view-section" hidden aria-label="POPs e Fichas RDC 978/2025">
+      <details class="card-box no-print">
+        <summary style="cursor:pointer;font-weight:700">⚙ Personalizar Cabeçalho Institucional dos POPs Antes de Imprimir (Opcional)</summary>
+        <p style="font-size:0.85rem;color:var(--muted);margin:0.5rem 0">Quando você tiver os dados do laboratório municipal, preencha abaixo para substituir automaticamente os colchetes <code>[SMS / LABORATÓRIO MUNICIPAL]</code>, <code>[Seu Nome]</code> e <code>[CRF]</code> em todos os POPs e Fichas:</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0.65rem;margin-block:0.65rem">
+          <div class="form-field"><label for="cfgLabName">Nome do Laboratório / Secretaria</label><input id="cfgLabName" type="text" placeholder="Ex.: Laboratório Municipal de Saúde"></div>
+          <div class="form-field"><label for="cfgAuthorName">Elaborado por (Seu Nome)</label><input id="cfgAuthorName" type="text" placeholder="Ex.: Dr. Pedro..."></div>
+          <div class="form-field"><label for="cfgCrf">Nº CRF / UF</label><input id="cfgCrf" type="text" placeholder="Ex.: 12345-SP"></div>
+          <div class="form-field"><label for="cfgRtName">Responsável Técnico (RT)</label><input id="cfgRtName" type="text" placeholder="Nome do RT"></div>
+        </div>
+        <button type="button" id="applyPopCfgBtn" class="btn btn-primary">Aplicar nos POPs e Fichas</button>
+      </details>
+
+      <div class="reader-grid">
+        <aside class="doc-sidebar" aria-label="Lista de POPs e Fichas">
+          <h2 style="font-size:0.95rem;margin:0 0 0.6rem;color:var(--muted)">Modelo Padrão, POPs e Planilhas</h2>
+          <ul id="popsList" class="doc-list"></ul>
+        </aside>
+        <article class="doc-viewer">
+          <div class="doc-toolbar">
+            <code id="popPathBadge">POPs/00_MODELO_PADRAO_POP.md</code>
+            <button type="button" id="printPopBtn" class="btn btn-primary">🖨 Imprimir POP / Salvar PDF A4</button>
+          </div>
+          <div id="popContent" class="md-body"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. FLASHCARDS DE FIXAÇÃO -->
+    <section id="view-flashcards" class="view-section" hidden aria-label="Flashcards de atualização">
+      <div id="fcChipBar" class="chip-bar"></div>
+      <div class="card-box flashcard-stage">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem">
+          <span id="fcSectorBadge" class="badge badge-pat">Atualização</span>
+          <span id="fcCounter" style="font-size:0.82rem;color:var(--muted)">Cartão 1</span>
+        </div>
+        <p id="fcQuestion" class="fc-question"></p>
+        <button type="button" id="fcFlipBtn" class="btn btn-primary">🔄 Mostrar / Ocultar Resposta</button>
+        <div id="fcAnswer" class="fc-answer" hidden></div>
+        <div style="display:flex;justify-content:center;flex-wrap:wrap;gap:0.6rem;margin-top:1.4rem">
+          <button type="button" id="fcPrevBtn" class="btn">⬅ Anterior</button>
+          <button type="button" id="fcMasterBtn" class="btn">✓ Marcar Dominado</button>
+          <button type="button" id="fcNextBtn" class="btn">Próximo ➡</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SIMULADOS DE CASOS CLÍNICOS DE BANCADA -->
+    <section id="view-simulados" class="view-section" hidden aria-label="Simulados de casos clínicos de bancada">
+      <div class="card-box" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem">
+        <div>
+          <h2 style="margin:0;font-size:1.25rem">Simulado de Tomada de Decisão na Bancada (UBS)</h2>
+          <p style="margin:0.2rem 0 0;font-size:0.86rem;color:var(--muted)">12 situações reais críticas que derrubam quem está voltando à rotina.</p>
+        </div>
+        <div style="display:flex;align-items:center;gap:0.6rem">
+          <strong id="quizScoreBadge">Acertos: 0 / 12</strong>
+          <button type="button" id="resetCasesBtn" class="btn">↺ Reiniciar</button>
+        </div>
+      </div>
+      <div id="casesContainer"></div>
+    </section>
+
+    <!-- 6. CALCULADORAS DIÁRIAS DE BANCADA -->
+    <section id="view-calculadoras" class="view-section" hidden aria-label="Calculadoras de bancada">
+      <div class="calc-grid">
+        <!-- CKD-EPI 2021 -->
+        <article class="card-box">
+          <h3 style="margin-top:0">1. Função Renal — CKD-EPI 2021 (Sem Raça)</h3>
+          <div class="form-row">
+            <div class="form-field"><label for="ckdCr">Creatinina (mg/dL)</label><input id="ckdCr" type="number" step="0.01" placeholder="Ex.: 1.15"></div>
+            <div class="form-field"><label for="ckdAge">Idade (anos ≥ 18)</label><input id="ckdAge" type="number" placeholder="Ex.: 64"></div>
+          </div>
+          <div class="form-field" style="margin-bottom:0.65rem">
+            <label for="ckdSex">Sexo Biológico</label>
+            <select id="ckdSex"><option value="F">Feminino</option><option value="M">Masculino</option></select>
+          </div>
+          <button type="button" id="btnCalcCkd" class="btn btn-primary">Calcular TFGe</button>
+          <div id="outCkd" class="calc-result">Aguardando valores...</div>
+        </article>
+
+        <!-- Perfil Lipídico -->
+        <article class="card-box">
+          <h3 style="margin-top:0">2. Perfil Lipídico (Não-HDL e LDL-C)</h3>
+          <div class="form-row">
+            <div class="form-field"><label for="lipCt">Colesterol Total (mg/dL)</label><input id="lipCt" type="number" placeholder="Ex.: 215"></div>
+            <div class="form-field"><label for="lipHdl">HDL-C (mg/dL)</label><input id="lipHdl" type="number" placeholder="Ex.: 44"></div>
+          </div>
+          <div class="form-field" style="margin-bottom:0.65rem">
+            <label for="lipTg">Triglicérides (mg/dL)</label><input id="lipTg" type="number" placeholder="Ex.: 240">
+          </div>
+          <button type="button" id="btnCalcLip" class="btn btn-primary">Calcular LDL e Não-HDL</button>
+          <div id="outLip" class="calc-result">Aguardando valores...</div>
+        </article>
+
+        <!-- Hematologia -->
+        <article class="card-box">
+          <h3 style="margin-top:0">3. Correções Hematológicas (NRBC &amp; Citrato)</h3>
+          <div class="form-row">
+            <div class="form-field"><label for="hemWbc">Leucócitos Aparelho (/µL)</label><input id="hemWbc" type="number" placeholder="Ex.: 22000"></div>
+            <div class="form-field"><label for="hemNrbc">Eritroblastos / 100 WBC</label><input id="hemNrbc" type="number" placeholder="Ex.: 25"></div>
+          </div>
+          <div class="form-field" style="margin-bottom:0.65rem">
+            <label for="hemPltCit">Plaquetas medidas no Tubo Azul Citrato (/µL)</label><input id="hemPltCit" type="number" placeholder="Ex.: 185000">
+          </div>
+          <button type="button" id="btnCalcHem" class="btn btn-primary">Corrigir Contagens</button>
+          <div id="outHem" class="calc-result">Aguardando valores...</div>
+        </article>
+
+        <!-- Coagulação -->
+        <article class="card-box">
+          <h3 style="margin-top:0">4. Coagulação (INR e Ajuste p/ Ht &gt; 55%)</h3>
+          <div class="form-row">
+            <div class="form-field"><label for="coagTpPac">TP Paciente (seg)</label><input id="coagTpPac" type="number" step="0.1" placeholder="Ex.: 24.5"></div>
+            <div class="form-field"><label for="coagTpNorm">TP Pool Normal (seg)</label><input id="coagTpNorm" type="number" step="0.1" placeholder="Ex.: 12.2"></div>
+          </div>
+          <div class="form-row">
+            <div class="form-field"><label for="coagIsi">ISI do Lote Atual</label><input id="coagIsi" type="number" step="0.01" value="1.15"></div>
+            <div class="form-field"><label for="coagHt">Hematócrito (% p/ ajuste)</label><input id="coagHt" type="number" placeholder="Ex.: 62"></div>
+          </div>
+          <input id="coagVol" type="hidden" value="2.7">
+          <button type="button" id="btnCalcCoag" class="btn btn-primary">Calcular INR / Citrato</button>
+          <div id="outCoag" class="calc-result">Aguardando valores...</div>
+        </article>
+
+        <!-- Diluição e HbA1c -->
+        <article class="card-box">
+          <h3 style="margin-top:0">5. Diluição de Soro &amp; Glicemia Média (HbA1c)</h3>
+          <div class="form-row">
+            <div class="form-field"><label for="dilSample">Vol. Soro (µL)</label><input id="dilSample" type="number" placeholder="Ex.: 50"></div>
+            <div class="form-field"><label for="dilSaline">Vol. Salina 0,9% (µL)</label><input id="dilSaline" type="number" placeholder="Ex.: 450"></div>
+          </div>
+          <div class="form-row">
+            <div class="form-field"><label for="dilRead">Leitura Diluída</label><input id="dilRead" type="number" step="0.1" placeholder="Ex.: 184"></div>
+            <div class="form-field"><label for="dilA1c">HbA1c (% → GME)</label><input id="dilA1c" type="number" step="0.1" placeholder="Ex.: 7.4"></div>
+          </div>
+          <button type="button" id="btnCalcDil" class="btn btn-primary">Calcular</button>
+          <div id="outDil" class="calc-result">Aguardando valores...</div>
+        </article>
+
+        <!-- Urocultura -->
+        <article class="card-box">
+          <h3 style="margin-top:0">6. Urocultura Quantitativa (UFC/mL)</h3>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="uroLoop">Alça Calibrada Usada</label>
+              <select id="uroLoop">
+                <option value="1000">1 µL (0,001 mL → × 1.000)</option>
+                <option value="100">10 µL (0,01 mL → × 100)</option>
+              </select>
+            </div>
+            <div class="form-field"><label for="uroCols">Nº de Colônias na Placa</label><input id="uroCols" type="number" placeholder="Ex.: 45"></div>
+          </div>
+          <button type="button" id="btnCalcUro" class="btn btn-primary">Calcular UFC/mL</button>
+          <div id="outUro" class="calc-result">Aguardando valores...</div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Light-Dismiss para Zoom do Atlas -->
+  <dialog id="detailDialog" closedby="any" aria-labelledby="dialogTitle">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <h3 id="dialogTitle" style="margin:0">Detalhes</h3>
+        <form method="dialog"><button type="submit" class="btn" aria-label="Fechar janela">✕ Fechar</button></form>
+      </div>
+      <div id="dialogBody"></div>
+    </div>
+  </dialog>
+
+  <script src="assets/js/docs-bundle.js"></script>
+  <script src="assets/js/atlas-data.js"></script>
+  <script src="assets/js/study-content.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
