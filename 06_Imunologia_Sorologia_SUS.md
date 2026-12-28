@@ -27,6 +27,8 @@
 > * Olhando só o soro puro, parece **VDRL NÃO REAGENTE**! Se você liberar negativo numa gestante com sífilis ativa, o bebê nasce com **Sífilis Congênita grave**!
 > * **REGRA OBRIGATÓRIA DO MINISTÉRIO DA SAÚDE / PNCQ:** Todo VDRL (especialmente em gestantes ou pacientes com Teste Rápido positivo!) **DEVE SER TESTADO NO SORO PURO E, NO MÍNIMO, NA DILUIÇÃO 1:8** simultaneamente na triagem! Se floculou na `1:8`, continue diluindo (`1:16`, `1:32`, `1:64`...) até negativar!
 
+![Mapa Prático de Diluição Seriada do VDRL e Fenômeno Prozona](assets/tecnicas/vdrl_diluicao_prozona.svg)
+
 ---
 
 ## 2. HIV e Hepatites Virais (B e C)

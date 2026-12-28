@@ -775,6 +775,28 @@
     out.innerHTML = `<strong>Contagem: ${ufc.toLocaleString("pt-BR")} UFC/mL</strong><br>${interp}`;
   });
 
+  // 10.7 Técnicas Manuais (VHS Ajustado por Idade, Neubauer Leucócitos 1:20 e Reticulócitos)
+  document.getElementById("btnCalcMan")?.addEventListener("click", () => {
+    const age = parseFloat(document.getElementById("manAge").value) || 0;
+    const sex = document.getElementById("manSex").value;
+    const neuSum = parseFloat(document.getElementById("manNeuWbc").value) || 0;
+    const retCount = parseFloat(document.getElementById("manRet").value) || 0;
+    const out = document.getElementById("outMan");
+    const lines = [];
+    if (age > 0) {
+      let maxVhs = sex === "F" ? 20 : 15;
+      if (age >= 50) maxVhs = sex === "F" ? (age + 10) / 2 : age / 2;
+      lines.push(`<strong>Limite Superior Esperado do VHS (1ªh — Miller): até ${Math.round(maxVhs)} mm/h</strong>`);
+    }
+    if (neuSum > 0) {
+      lines.push(`<strong>Neubauer Leucócitos (Soma ${neuSum} × 50): ${(neuSum * 50).toLocaleString("pt-BR")} /µL</strong>`);
+    }
+    if (retCount > 0) {
+      lines.push(`<strong>Reticulócitos: ${(retCount / 10).toFixed(1)}%</strong> (${retCount} contados em 1.000 hemácias)`);
+    }
+    out.innerHTML = lines.length ? lines.join("<br>") : "Preencha ao menos um dos campos (Idade p/ VHS, Soma Neubauer ou Reticulócitos).";
+  });
+
   // ---------- 11. Busca Global Rápida ----------
   const globalSearch = document.getElementById("globalSearchInput");
   globalSearch?.addEventListener("keydown", (e) => {

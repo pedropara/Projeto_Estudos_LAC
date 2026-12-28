@@ -144,6 +144,30 @@ window.LAC_STUDY_DATA = {
       sector: "Qualidade",
       q: "Qual a diferença prática entre violação das regras 1_3s e 2_2s de Westgard no Controle Interno?",
       a: "1_3s (> 3 DP isolado) aponta principalmente ERRO ALEATÓRIO (bolha, fibrina, pipetagem). 2_2s (dois controles > 2 DP para o mesmo lado) aponta ERRO SISTEMÁTICO (reagente degradado, temperatura fora ou perda de calibração). Ambas bloqueiam a liberação!"
+    },
+    {
+      id: "fc-25",
+      sector: "Técnicas Manuais",
+      q: "Como preparar o VHS (Westergren modificado) a partir do tubo Roxo de EDTA e por que não se lê mais a 2ª hora nem o Índice de Katz?",
+      a: "Diluir na proporção exata 4:1 -> 1.600 µL (1,6 mL) de sangue EDTA em temperatura ambiente + 400 µL (0,4 mL) de Citrato de Sódio 3,8% (ou Salina 0,85%). Montar a 90° rigorosamente vertical longe de vibração e ler apenas em 60 min (excluindo a camada de leucócitos). A 2ª hora e o Índice de Katz foram abolidos pelo ICSH e SBPC/ML por não agregarem valor clínico!"
+    },
+    {
+      id: "fc-26",
+      sector: "Técnicas Manuais",
+      q: "Quais erros técnicos ACELERAM falsamente vs. RETARDAM falsamente o resultado do VHS?",
+      a: "ACELERAM (falso alto): inclinar a pipeta (3° já aumenta 30%!), vibração de centrífuga na mesma bancada e calor (> 25 °C). RETARDAM (falso baixo): sangue velho (> 4h em T.A.), montar amostra gelada recém-saída da geladeira, microcoágulos ou bolhas."
+    },
+    {
+      id: "fc-27",
+      sector: "Técnicas Manuais",
+      q: "Qual é a diluição e o fator multiplicador para contagem manual de Leucócitos na Câmara de Neubauer com Líquido de Türk?",
+      a: "Diluição 1:20 (380 µL de Líquido de Türk + 20 µL de sangue EDTA). Contam-se os 4 quadrantes grandes laterais (L1+L2+L3+L4) em 10x e multiplica-se a soma por 50 para obter Leucócitos/µL!"
+    },
+    {
+      id: "fc-28",
+      sector: "Técnicas Manuais",
+      q: "Por que nos testes de Coombs Direto/Indireto e Pesquisa de D Fraco é obrigatório lavar as hemácias 3 a 4 vezes decantando totalmente a última salina?",
+      a: "Porque quantidades mínimas (traços) de imunoglobulina IgG livre residual do soro/plasma neutralizam o reagente Soro de Coombs (Antiglobulina Humana), causando resultado FALSO NEGATIVO!"
     }
   ],
 
@@ -327,6 +351,36 @@ window.LAC_STUDY_DATA = {
       ],
       correct: 1,
       explanation: "Raciocínio clássico de bancada! Quando VÁRIOS analitos de químicas completamente diferentes (enzimáticos, colorimétricos, UV) sobem juntos na mesma proporção no controle, o problema quase sempre está NO PRÓPRIO CONTROLE (reconstituição com menos água ou evaporação na cubeta!). Se você recalibrar o aparelho usando esse controle/calibrador concentrado, vai jogar todos os pacientes para baixo!"
+    },
+    {
+      id: "case-13",
+      sector: "Técnicas Manuais (VHS)",
+      title: "Caso 13 — VHS Discrepante na Mesma Manhã",
+      scenario: "Estagiário montou uma bateria de 8 exames de VHS (Westergren modificado: 1,6 mL de sangue EDTA + 0,4 mL de citrato 3,8%) em uma estante apoiada ao lado da centrífuga de urina/soro e levemente desnivelada. Quase todos os pacientes jovens saudáveis saíram com VHS entre 35 e 55 mm na 1ª hora, e o médico mais antigo da UBS ainda pediu para calcular o 'Índice de Katz com a 2ª hora'.",
+      question: "Qual é a análise técnica e a conduta correta?",
+      options: [
+        "Deixar os tubos mais 60 minutos na mesma bancada para ler a 2ª hora e liberar o Índice de Katz solicitado.",
+        "A vibração da centrífuga e a inclinação da estante (3° já elevam o VHS em 30%!) causaram aceleração espúria em lote; transferir a estante para bancada exclusiva nivelada a 90° livre de vibração, repetir as amostras (< 4h da coleta) em 60 min e orientar que a leitura de 2ª hora / Índice de Katz foi abolida pelo ICSH e SBPC/ML.",
+        "Guardar os tubos de EDTA na geladeira e montar o VHS imediatamente com o sangue a 4 °C para frear a queda.",
+        "Trocar o diluente por água destilada na proporção 1:1."
+      ],
+      correct: 1,
+      explanation: "Inclinação da pipeta (efeito Boycott: apenas 3° aceleram a queda em até 30%!) e vibração mecânica de centrífugas são as maiores causas de falso aumento coletivo de VHS! Além disso, sangue a 4 °C retarda falsamente o exame (deve estar a 18–25 °C) e o Índice de Katz/2ª hora não deve mais ser realizado."
+    },
+    {
+      id: "case-14",
+      sector: "Técnicas Manuais (Microbiologia)",
+      title: "Caso 14 — Leitura do Tubo de TSI na Coprocultura",
+      scenario: "Colônia lactose-negativa (incolor no Ágar MacConkey e com centro preto no Ágar SS) de paciente com diarreia febril foi repicada em Ágar TSI com tampa levemente frouxa a 35 °C por 20h. Resultado: Rampa Vermelha (Alcalina) / Fundo Amarelo (Ácido) com forte enegrecimento preto (H2S +) e rachadura de gás no ágar (K/A, gás+, H2S+). Urease foi negativa e Lisina positiva.",
+      question: "Qual enteropatógeno clássico apresenta exatamente esse perfil?",
+      options: [
+        "Escherichia coli enteropatogênica.",
+        "Shigella sonnei.",
+        "Salmonella enterica.",
+        "Pseudomonas aeruginosa."
+      ],
+      correct: 2,
+      explanation: "TSI K/A (só fermenta glicose, rampa vermelha e fundo amarelo) + H2S positivo (preto) + gás + Urease NEGATIVA é o perfil clássico de Salmonella! (Proteus também produz H2S em K/A, mas tem Urease fortemente positiva em poucas horas; Shigella faz K/A SEM gás e SEM H2S; Pseudomonas faz K/K tudo vermelho)."
     }
   ]
 };

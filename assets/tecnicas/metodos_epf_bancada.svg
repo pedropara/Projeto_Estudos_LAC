@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" role="img" aria-label="Resumo visual das 4 técnicas parasitológicas de bancada: Hoffman, Faust, Ritchie e Rugai">
+  <rect width="900" height="280" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="450" y="30" font-family="system-ui, sans-serif" font-size="17" font-weight="800" text-anchor="middle" fill="#0f172a">ONDE COLHER A GOTA EM CADA TÉCNICA PARASITOLÓGICA DE BANCADA (EPF)</text>
+
+  <!-- 1. Hoffman (HPJ) -->
+  <g transform="translate(38, 52)">
+    <polygon points="30,20 140,20 96,142 74,142" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+    <polygon points="71,122 99,122 95,141 75,141" fill="#92400e"/>
+    <line x1="85" y1="6" x2="85" y2="132" stroke="#b91c1c" stroke-width="3"/>
+    <text x="85" y="168" font-family="system-ui, sans-serif" font-size="12" font-weight="800" text-anchor="middle" fill="#0369a1">1. Hoffman (HPJ)</text>
+    <text x="85" y="184" font-family="system-ui, sans-serif" font-size="9.8" text-anchor="middle" fill="#334155">Sedimentação em água (1–2h)</text>
+    <text x="85" y="199" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#b91c1c">Colher no ÁPICE DO FUNDO</text>
+    <text x="85" y="213" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle" fill="#64748b">Ovos pesados (Schistosoma, Ascaris)</text>
+  </g>
+
+  <!-- 2. Faust -->
+  <g transform="translate(260, 52)">
+    <rect x="62" y="22" width="46" height="120" rx="18" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+    <!-- Película superficial -->
+    <rect x="64" y="30" width="42" height="6" fill="#eab308"/>
+    <path d="M64 125 H106 V130 A14 14 0 0 1 64 130 Z" fill="#78350f"/>
+    <!-- Alça dobrada em L -->
+    <path d="M115 6 V32 H90" fill="none" stroke="#b91c1c" stroke-width="2.6"/>
+    <circle cx="86" cy="32" r="4" fill="none" stroke="#b91c1c" stroke-width="2"/>
+    <text x="85" y="168" font-family="system-ui, sans-serif" font-size="12" font-weight="800" text-anchor="middle" fill="#b45309">2. Faust (ZnSO₄ 33%)</text>
+    <text x="85" y="184" font-family="system-ui, sans-serif" font-size="9.8" text-anchor="middle" fill="#334155">Flutuação d = 1,18 (2.500 rpm/1 min)</text>
+    <text x="85" y="199" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#b91c1c">Colher PELÍCULA SUPERFICIAL</text>
+    <text x="85" y="213" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle" fill="#64748b">Cistos de Giardia/Amebas e ovos leves</text>
+  </g>
+
+  <!-- 3. Ritchie -->
+  <g transform="translate(480, 52)">
+    <rect x="62" y="22" width="46" height="120" rx="18" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+    <rect x="64" y="34" width="42" height="24" fill="#e2e8f0"/>
+    <rect x="64" y="58" width="42" height="12" fill="#a16207"/>
+    <rect x="64" y="70" width="42" height="54" fill="#fef3c7"/>
+    <path d="M64 124 H106 V130 A14 14 0 0 1 64 130 Z" fill="#78350f"/>
+    <text x="114" y="49" font-family="system-ui, sans-serif" font-size="8" fill="#475569">← Acetato etila</text>
+    <text x="114" y="67" font-family="system-ui, sans-serif" font-size="8" font-weight="700" fill="#92400e">← Rolha gordura</text>
+    <text x="114" y="98" font-family="system-ui, sans-serif" font-size="8" fill="#475569">← Formol 10%</text>
+    <text x="114" y="133" font-family="system-ui, sans-serif" font-size="8" font-weight="700" fill="#b91c1c">← Sedimento!</text>
+    <text x="85" y="168" font-family="system-ui, sans-serif" font-size="12" font-weight="800" text-anchor="middle" fill="#334155">3. Ritchie (Formol-Acetato)</text>
+    <text x="85" y="184" font-family="system-ui, sans-serif" font-size="9.8" text-anchor="middle" fill="#334155">Descolar rolha e verter líquido</text>
+    <text x="85" y="199" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#b91c1c">Ler BOTÃO DO FUNDO</text>
+    <text x="85" y="213" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle" fill="#64748b">Limpa fezes gordurosas (Cistos + Ovos)</text>
+  </g>
+
+  <!-- 4. Rugai -->
+  <g transform="translate(702, 52)">
+    <polygon points="30,20 140,20 96,142 74,142" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+    <!-- Trouxinha de gaze invertida -->
+    <rect x="60" y="16" width="50" height="44" rx="8" fill="#92400e" stroke="#f8fafc" stroke-width="3" stroke-dasharray="4,2"/>
+    <text x="85" y="102" font-family="system-ui, sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#c2410c">Água 42–45 °C</text>
+    <circle cx="85" cy="135" r="5" fill="#15803d"/>
+    <text x="85" y="168" font-family="system-ui, sans-serif" font-size="12" font-weight="800" text-anchor="middle" fill="#c2410c">4. Rugai / Baermann</text>
+    <text x="85" y="184" font-family="system-ui, sans-serif" font-size="9.8" text-anchor="middle" fill="#334155">Fezes FRESCAS s/ geladeira (60 min)</text>
+    <text x="85" y="199" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#15803d">Colher LARVAS NO FUNDO</text>
+    <text x="85" y="213" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle" fill="#64748b">Strongyloides stercoralis vivo!</text>
+  </g>
+</svg>

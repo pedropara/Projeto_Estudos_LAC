@@ -94,6 +94,8 @@ Antes de liberar qualquer EAS, cruze a tira com o sedimento. **Incoerências sem
 
 Em laboratório municipal pequeno, a combinação de **Hoffman (HPJ) + Faust (ou Ritchie)** cobre > 90% dos parasitas, complementada por **Rugai ou Baermann-Moraes** para larvas!
 
+![Onde Colher a Gota em Cada Técnica Parasitológica](assets/tecnicas/metodos_epf_bancada.svg)
+
 | Método | Princípio Técnico | Indicado Principalmente Para |
 | :--- | :--- | :--- |
 | **Exame Direto a Fresco (Salina 0,9% + Lugol)** | Microscopia imediata sem enriquecimento | **Fezes líquidas/diarreicas recém-emitidas (< 30–60 min):** ver **trofozoítos móveis** de *Giardia* ou *Entamoeba*! *(Na salina vê-se motilidade; o Lugol mata o trofozoíto, mas cora os núcleos dos cistos!)* |

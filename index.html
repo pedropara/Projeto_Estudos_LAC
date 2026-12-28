@@ -47,7 +47,7 @@
     <section id="view-modulos" class="view-section" aria-label="Módulos de estudo">
       <div class="reader-grid">
         <aside class="doc-sidebar" aria-label="Lista de módulos de estudo">
-          <h2 style="font-size:0.95rem;margin:0 0 0.6rem;color:var(--muted)">Guias de Estudo (00 a 08)</h2>
+          <h2 style="font-size:0.95rem;margin:0 0 0.6rem;color:var(--muted)">Guias de Estudo (00 a 09)</h2>
           <ul id="modulosList" class="doc-list"></ul>
         </aside>
         <article class="doc-viewer">
@@ -238,6 +238,21 @@
           </div>
           <button type="button" id="btnCalcUro" class="btn btn-primary">Calcular UFC/mL</button>
           <div id="outUro" class="calc-result">Aguardando valores...</div>
+        </article>
+
+        <!-- VHS, Neubauer & Reticulócitos -->
+        <article class="card-box">
+          <h3 style="margin-top:0">7. Técnicas Manuais: VHS (Idade), Neubauer &amp; Reticulócitos</h3>
+          <div class="form-row">
+            <div class="form-field"><label for="manAge">Idade p/ VHS máx. (anos)</label><input id="manAge" type="number" placeholder="Ex.: 68"></div>
+            <div class="form-field"><label for="manSex">Sexo (VHS)</label><select id="manSex"><option value="F">Feminino</option><option value="M">Masculino</option></select></div>
+          </div>
+          <div class="form-row">
+            <div class="form-field"><label for="manNeuWbc">Neubauer WBC (Soma 4Q Türk 1:20)</label><input id="manNeuWbc" type="number" placeholder="Ex.: 142"></div>
+            <div class="form-field"><label for="manRet">Reticulócitos em 1.000 RBC</label><input id="manRet" type="number" placeholder="Ex.: 28"></div>
+          </div>
+          <button type="button" id="btnCalcMan" class="btn btn-primary">Calcular Técnicas Manuais</button>
+          <div id="outMan" class="calc-result">Aguardando valores...</div>
         </article>
       </div>
     </section>

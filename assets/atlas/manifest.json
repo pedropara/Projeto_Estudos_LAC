@@ -574,5 +574,68 @@
     "artist": "Wikimedia Commons",
     "license": "Public domain",
     "bytes": 49522
+  },
+  "tec_vhs_rack": {
+    "path": "assets/tecnicas/tec_vhs_rack.jpg",
+    "source_title": "File:StaRRsed pipet array.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:StaRRsed_pipet_array.jpg",
+    "license": "CC0",
+    "bytes": 183281
+  },
+  "tec_esfregaco": {
+    "path": "assets/tecnicas/tec_esfregaco.jpg",
+    "source_title": "File:Peripheral blood smear - stained and unstained.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Peripheral_blood_smear_-_stained_and_unstained.jpg",
+    "license": "CC BY-SA 3.0",
+    "bytes": 246891
+  },
+  "tec_neubauer_hand": {
+    "path": "assets/tecnicas/tec_neubauer_hand.jpg",
+    "source_title": "File:Hemocytometer with gloved hand.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hemocytometer_with_gloved_hand.JPG",
+    "license": "CC BY 2.5",
+    "bytes": 119081
+  },
+  "tec_neubauer_grid": {
+    "path": "assets/tecnicas/tec_neubauer_grid.jpg",
+    "source_title": "File:Hemocytometer grid 100x.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hemocytometer_grid_100x.jpg",
+    "license": "CC BY 2.5",
+    "bytes": 223248
+  },
+  "tec_tsi_tubes": {
+    "path": "assets/tecnicas/tec_tsi_tubes.jpg",
+    "source_title": "File:TSIagar.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:TSIagar.JPG",
+    "license": "CC BY-SA 3.0",
+    "bytes": 112349
+  },
+  "tec_camp_test": {
+    "path": "assets/tecnicas/tec_camp_test.jpg",
+    "source_title": "File:CAMP test.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CAMP_test.JPG",
+    "license": "CC0",
+    "bytes": 127269
+  },
+  "tec_kirby_bauer": {
+    "path": "assets/tecnicas/tec_kirby_bauer.jpg",
+    "source_title": "File:Agar Diffusion Method 1.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Agar_Diffusion_Method_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "bytes": 76447
+  },
+  "tec_coagulase_tubo": {
+    "path": "assets/tecnicas/tec_coagulase_tubo.jpg",
+    "source_title": "File:Tube coagulase test of Staphylococcus aureus -Positive and negative Demonstration.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tube_coagulase_test_of_Staphylococcus_aureus_-Positive_and_negative_Demonstration.jpg",
+    "license": "CC BY-SA 4.0",
+    "bytes": 68547
+  },
+  "tec_rpr_vdrl": {
+    "path": "assets/tecnicas/tec_rpr_vdrl.jpg",
+    "source_title": "File:RPR Test Reactive.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:RPR_Test_Reactive.jpg",
+    "license": "CC BY-SA 4.0",
+    "bytes": 237363
   }
 }

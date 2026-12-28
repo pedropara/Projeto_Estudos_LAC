@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 285" role="img" aria-label="Mapa de diluição seriada do VDRL e demonstração do Fenômeno Prozona">
+  <rect width="880" height="285" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="440" y="30" font-family="system-ui, sans-serif" font-size="17" font-weight="800" text-anchor="middle" fill="#0f172a">DILUIÇÃO SERIADA DO VDRL QUANTITATIVO E DEMONSTRAÇÃO DO FENÔMENO PROZONA</text>
+  <text x="440" y="49" font-family="system-ui, sans-serif" font-size="11.5" text-anchor="middle" fill="#475569">Triagem obrigatória: testar SEMPRE Soro Puro + Diluição 1:8! • Rotação orbital: 180 rpm por 4 min • Leitura ao microscópio (10x)</text>
+
+  <!-- Placa Escavada 6 poços -->
+  <rect x="34" y="68" width="812" height="142" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+
+  <!-- Poço 1: Puro -->
+  <g transform="translate(88, 128)">
+    <circle cx="0" cy="0" r="36" fill="#fef9c3" stroke="#64748b" stroke-width="2"/>
+    <text x="0" y="-44" font-family="system-ui, sans-serif" font-size="12" font-weight="800" text-anchor="middle" fill="#0f172a">PURO (1:1)</text>
+    <text x="0" y="4" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#b91c1c">Sem grumos!</text>
+    <text x="0" y="54" font-family="system-ui, sans-serif" font-size="9.5" text-anchor="middle" fill="#475569">50 µL Soro puro</text>
+    <text x="0" y="67" font-family="system-ui, sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#b91c1c">(Falso – Prozona!)</text>
+  </g>
+
+  <!-- Poço 2: 1:2 -->
+  <g transform="translate(226, 128)">
+    <circle cx="0" cy="0" r="36" fill="#fef9c3" stroke="#64748b" stroke-width="2"/>
+    <text x="0" y="-44" font-family="system-ui, sans-serif" font-size="12" font-weight="800" text-anchor="middle" fill="#0f172a">1 : 2</text>
+    <circle cx="-8" cy="-4" r="1.5" fill="#475569"/><circle cx="10" cy="6" r="1.5" fill="#475569"/>
+    <text x="0" y="54" font-family="system-ui, sans-serif" font-size="9.5" text-anchor="middle" fill="#475569">50 µL Salina +</text>
+    <text x="0" y="67" font-family="system-ui, sans-serif" font-size="9.5" text-anchor="middle" fill="#475569">50 µL Soro</text>
+  </g>
+
+  <!-- Setas de transferência 50 uL -->
+  <path d="M254 96 Q295 72 336 96" fill="none" stroke="#0f766e" stroke-width="2"/>
+  <text x="295" y="80" font-family="system-ui, sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#0f766e">50 µL ➔</text>
+
+  <!-- Poço 3: 1:4 -->
+  <g transform="translate(364, 128)">
+    <circle cx="0" cy="0" r="36" fill="#fef9c3" stroke="#64748b" stroke-width="2"/>
+    <text x="0" y="-44" font-family="system-ui, sans-serif" font-size="12" font-weight="800" text-anchor="middle" fill="#0f172a">1 : 4</text>
+    <g fill="#334155"><circle cx="-12" cy="-8" r="2.2"/><circle cx="8" cy="-6" r="2.2"/><circle cx="-4" cy="10" r="2.2"/><circle cx="12" cy="8" r="2.2"/></g>
+    <text x="0" y="54" font-family="system-ui, sans-serif" font-size="9.5" text-anchor="middle" fill="#475569">50 µL Salina</text>
+    <text x="0" y="67" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle" fill="#b45309">(Floculação fraca)</text>
+  </g>
+
+  <path d="M392 96 Q433 72 474 96" fill="none" stroke="#0f766e" stroke-width="2"/>
+  <text x="433" y="80" font-family="system-ui, sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#0f766e">50 µL ➔</text>
+
+  <!-- Poço 4: 1:8 (Zona de Equivalência!) -->
+  <g transform="translate(502, 128)">
+    <circle cx="0" cy="0" r="36" fill="#fef08a" stroke="#15803d" stroke-width="3"/>
+    <text x="0" y="-44" font-family="system-ui, sans-serif" font-size="12" font-weight="800" text-anchor="middle" fill="#15803d">1 : 8 (FORTE!)</text>
+    <g fill="#0f172a"><circle cx="-14" cy="-10" r="4"/><circle cx="6" cy="-12" r="4.5"/><circle cx="14" cy="4" r="4"/><circle cx="-6" cy="8" r="5"/><circle cx="4" cy="15" r="3.8"/><circle cx="-15" cy="6" r="3.8"/></g>
+    <text x="0" y="54" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#15803d">Grumos Grandes!</text>
+    <text x="0" y="67" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle" fill="#15803d">(Equivalência Ag-Ac)</text>
+  </g>
+
+  <path d="M530 96 Q571 72 612 96" fill="none" stroke="#0f766e" stroke-width="2"/>
+  <text x="571" y="80" font-family="system-ui, sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#0f766e">50 µL ➔</text>
+
+  <!-- Poço 5: 1:16 -->
+  <g transform="translate(640, 128)">
+    <circle cx="0" cy="0" r="36" fill="#fef08a" stroke="#15803d" stroke-width="2.5"/>
+    <text x="0" y="-44" font-family="system-ui, sans-serif" font-size="12" font-weight="800" text-anchor="middle" fill="#15803d">1 : 16 (+)</text>
+    <g fill="#1e293b"><circle cx="-10" cy="-8" r="3.2"/><circle cx="10" cy="-6" r="3.2"/><circle cx="-4" cy="9" r="3.5"/><circle cx="11" cy="10" r="3"/></g>
+    <text x="0" y="54" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#15803d">Último Reagente</text>
+    <text x="0" y="67" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle" fill="#0f766e">(Título = 1:16)</text>
+  </g>
+
+  <path d="M668 96 Q709 72 750 96" fill="none" stroke="#0f766e" stroke-width="2"/>
+  <text x="709" y="80" font-family="system-ui, sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#0f766e">50 µL ➔</text>
+
+  <!-- Poço 6: 1:32 -->
+  <g transform="translate(778, 128)">
+    <circle cx="0" cy="0" r="36" fill="#fef9c3" stroke="#64748b" stroke-width="2"/>
+    <text x="0" y="-44" font-family="system-ui, sans-serif" font-size="12" font-weight="800" text-anchor="middle" fill="#64748b">1 : 32 (–)</text>
+    <text x="0" y="4" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle" fill="#64748b">Disperso</text>
+    <text x="0" y="54" font-family="system-ui, sans-serif" font-size="9.5" text-anchor="middle" fill="#475569">Desprezar 50 µL</text>
+    <text x="0" y="67" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle" fill="#64748b">finais + pingar Ag</text>
+  </g>
+
+  <text x="440" y="252" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle" fill="#0f172a">Após preparar as diluições (50 µL finais em cada anel de 14 mm): adicionar 1 gota calibrada (17 µL — agulha 18G sem bisel, 60 gotas/mL) da suspensão antigênica VDRL!</text>
+</svg>

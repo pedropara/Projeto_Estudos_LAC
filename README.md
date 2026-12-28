@@ -26,7 +26,8 @@
 | **05** | [05_Microbiologia_e_Culturas.md](./05_Microbiologia_e_Culturas.md) | Gram, BAAR (Ziehl-Neelsen — escala MS), Urocultura quantitativa, fluxogramas manuais de bancada, **Antibiograma BrCAST** e resistências intrínsecas. | **Alta** |
 | **06** | [06_Imunologia_Sorologia_SUS.md](./06_Imunologia_Sorologia_SUS.md) | Sífilis (fluxograma reverso e diluição contra efeito prozona no VDRL), HIV, Hepatites B/C, Pré-Natal (Toxoplasmose + Avidez de IgG), Dengue (NS1 × IgM) e ABO/RhD. | **Média-Alta** |
 | **07** | [07_Qualidade_RDC978_e_Consulta_Rapida.md](./07_Qualidade_RDC978_e_Consulta_Rapida.md) | Checklist **RDC 978/2025**, Regras de Westgard na prática, Biossegurança/PGRSS (RDC 222/2018), **Tabela de Valores Críticos (Pânico)** e Checklist Diário. | **Crítica** |
-| **08** | [08_Atlas_Microscopia_Hemato_Urina_Fezes.md](./08_Atlas_Microscopia_Hemato_Urina_Fezes.md) | **Atlas Ilustrado (32 Fotomicrografias Clínicas Reais):** Hematoscopia, Cristais/Cilindros Urinários e Cistos/Ovos/Larvas Parasitológicos + diagnósticos diferenciais. | **Alta (Microscopia)** |
+| **08** | [08_Atlas_Microscopia_Hemato_Urina_Fezes.md](./08_Atlas_Microscopia_Hemato_Urina_Fezes.md) | **Atlas Ilustrado (72 Fotografias Reais + Infográficos):** Tubos de coleta, HIL, Hematoscopia, Sedimentoscopia Urinária e Parasitologia. | **Alta (Microscopia)** |
+| **09** | [09_Manual_Passo_a_Passo_Tecnicas_de_Bancada.md](./09_Manual_Passo_a_Passo_Tecnicas_de_Bancada.md) | **Receituário Técnico Passo a Passo:** **VHS (Westergren 4:1)**, Esfregaço/Colorações, Câmara de Neubauer, Reticulócitos, Falcização, TP/TTPa manual, ABO/Rh e Coombs em tubo, VDRL seriado, Látex, Ziehl fecal e provas microbiológicas (TSI, Coagulase, CAMP). | **Crítica (Execução)** |
 
 ---
 
@@ -42,6 +43,7 @@ Todos os POPs seguem o mesmo layout institucional padronizado e podem ter o cabe
 * [POP-GER-004](./POPs/POP-GER-004_Biosseguranca_Limpeza_Desinfeccao_e_PGRSS.md) — Biossegurança (NR-32), Desinfecção, PGRSS (RDC 222/2018) e Fluxo de Acidente Biológico.
 * [POP-BIO-001](./POPs/POP-BIO-001_Rotina_de_Bioquimica_Calibracao_e_Diluicoes.md) — Rotina de Bioquímica Clínica, Calibração, Linearidade, Diluições e Equações Padronizadas.
 * [POP-HEM-001](./POPs/POP-HEM-001_Hemograma_Hematoscopia_VHS_e_Coagulacao.md) — Hemograma, Critérios de Revisão de Lâmina (ICSH), Interferentes, VHS e Coagulação (TP/INR e TTPa).
+* [POP-HEM-002](./POPs/POP-HEM-002_Velocidade_de_Hemossedimentacao_VHS_Westergren.md) — Determinação da Velocidade de Hemossedimentação (VHS) pelo Método Padrão de Westergren.
 * [POP-URI-001](./POPs/POP-URI-001_Exame_de_Urina_Rotina_EAS_NBR15268.md) — Exame de Urina de Rotina (EAS) conforme **ABNT NBR 15268:2025**.
 * [POP-PAR-001](./POPs/POP-PAR-001_Exame_Parasitologico_de_Fezes_e_PSOF.md) — Exame Parasitológico de Fezes (Direto, HPJ, Faust, Rugai) e Sangue Oculto (FIT).
 * [POP-MIC-001](./POPs/POP-MIC-001_Urocultura_Gram_BAAR_e_Antibiograma_BrCAST.md) — Urocultura Quantitativa, Gram, Baciloscopia (BAAR) e Antibiograma (**BrCAST**).

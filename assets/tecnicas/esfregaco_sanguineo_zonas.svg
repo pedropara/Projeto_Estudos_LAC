@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 290" role="img" aria-label="Técnica de confecção do esfregaço sanguíneo em cunha e zonas de leitura microscópica">
+  <rect width="860" height="290" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="430" y="30" font-family="system-ui, sans-serif" font-size="17.5" font-weight="800" text-anchor="middle" fill="#0f172a">CONFECÇÃO DO ESFREGAÇO SANGUÍNEO EM CUNHA E ZONAS DE LEITURA (ICSH)</text>
+
+  <!-- Esquerda: Ângulo da extensora -->
+  <g transform="translate(36, 58)">
+    <rect x="0" y="128" width="290" height="18" rx="3" fill="#e2e8f0" stroke="#64748b" stroke-width="1.8"/>
+    <ellipse cx="95" cy="126" rx="10" ry="5" fill="#dc2626"/>
+    <!-- Lâmina extensora a 35 graus -->
+    <line x1="95" y1="126" x2="205" y2="36" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+    <path d="M135 126 A40 40 0 0 0 126 101" fill="none" stroke="#0f766e" stroke-width="2"/>
+    <text x="166" y="116" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#0f766e">30° a 45°</text>
+    <path d="M175 50 H245 M237 44 L246 50 L237 56" fill="none" stroke="#dc2626" stroke-width="2.4"/>
+    <text x="212" y="36" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle" fill="#dc2626">Movimento único e firme</text>
+
+    <text x="0" y="172" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a">Ajuste do Ângulo pelo Hematócrito:</text>
+    <text x="0" y="190" font-family="system-ui, sans-serif" font-size="10" fill="#334155">• Paciente Anêmico (sangue ralo): Aumentar ângulo (&gt; 45°) e correr rápido</text>
+    <text x="0" y="207" font-family="system-ui, sans-serif" font-size="10" fill="#334155">• Poliglobúlico / RN (Ht &gt; 55%): Diminuir ângulo (25°–30°) e correr devagar</text>
+  </g>
+
+  <!-- Direita: Zonas da lâmina pronta -->
+  <g transform="translate(425, 62)">
+    <rect x="0" y="15" width="395" height="118" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+    <!-- Etiqueta fosca -->
+    <rect x="6" y="21" width="58" height="106" fill="#e2e8f0" stroke="#cbd5e1"/>
+    <text x="35" y="78" font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" fill="#475569" transform="rotate(-90 35 78)">IDENTIFICAÇÃO</text>
+
+    <!-- Esfregaço em bala/língua -->
+    <path d="M74 28 H225 C288 30, 326 44, 342 74 C326 104, 288 118, 225 120 H74 Z" fill="#fca5a5" fill-opacity="0.45" stroke="#ef4444" stroke-width="1.5"/>
+    <!-- Cabeça densa -->
+    <rect x="74" y="28" width="105" height="92" fill="#dc2626" fill-opacity="0.45"/>
+    <!-- Zona Ideal Monocamada destacada -->
+    <rect x="225" y="31" width="66" height="86" fill="#22c55e" fill-opacity="0.24" stroke="#15803d" stroke-width="2.2" stroke-dasharray="4,2"/>
+
+    <text x="126" y="78" font-family="system-ui, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">CABEÇA</text>
+    <text x="126" y="92" font-family="system-ui, sans-serif" font-size="8.5" text-anchor="middle" fill="#7f1d1d">(Grossa / Empilhada)</text>
+
+    <text x="258" y="72" font-family="system-ui, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle" fill="#166534">MONOCAMADA</text>
+    <text x="258" y="86" font-family="system-ui, sans-serif" font-size="8.5" font-weight="700" text-anchor="middle" fill="#166534">(ZONA IDEAL!)</text>
+
+    <text x="328" y="78" font-family="system-ui, sans-serif" font-size="9.5" font-weight="800" text-anchor="middle" fill="#b45309">FRANJA</text>
+
+    <!-- Legenda inferior -->
+    <text x="0" y="160" font-family="system-ui, sans-serif" font-size="10" fill="#166534">✓ Monocamada: Hemácias quase se tocando sem sobrepor → Ler diferencial (100 WBC) e série vermelha!</text>
+    <text x="0" y="178" font-family="system-ui, sans-serif" font-size="10" fill="#b45309">⚠ Franja / Bordas: Varrer em 10x/40x para achar GRUMOS DE PLAQUETAS (EDTA), células gigantes e parasitas!</text>
+    <text x="0" y="196" font-family="system-ui, sans-serif" font-size="10" fill="#b91c1c">✗ Cabeça / Ponta Extrema: Nunca diagnosticar rouleaux na cabeça nem esferócitos na ponta extrema!</text>
+  </g>
+</svg>

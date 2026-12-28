@@ -132,9 +132,24 @@ Não é preciso ler lâmina de 100% dos hemogramas normais sem flags, mas **SEMP
 
 ## 5. VHS e Coagulação Básica (TP/INR e TTPa)
 
-### A. VHS (Velocidade de Hemossedimentação — Método de Westergren)
-* Tubo de EDTA (diluído 4:1 em citrato conforme sistema Westergren) ou tubo próprio a vácuo de VHS.
-* **Erros fatais no VHS:** Tubo inclinado (inclinação de apenas **3 graus acelera o VHS em até 30%!**), bancada vibrando (perto da centrífuga!), temperatura da sala fora de $18\text{–}25\text{ }^\circ\text{C}$ ou leitura fora de 60 minutos exatos.
+### A. VHS (Velocidade de Hemossedimentação — Método Padrão de Westergren / ICSH)
+
+![Guia Completo do VHS Método de Westergren](assets/tecnicas/vhs_westergren_passo_a_passo.svg)
+
+* **O que mudou no VHS:** A leitura da **"2ª hora"** e o antigo **Índice de Katz** foram **abolidos** pelo ICSH e pela SBPC/ML! Libera-se **exclusivamente a leitura de 60 minutos (`mm` ou `mm/h`)**.
+* **As 3 Fases Físicas em 60 Minutos:**
+  1. **Agregação / *Rouleaux* (`0–10 min`):** Fibrinogênio e imunoglobulinas anulam o Potencial Zeta negativo das hemácias, empilhando-as como moedas.
+  2. **Decantação Rápida (`10–50 min`):** Queda em velocidade constante máxima.
+  3. **Compactação (`50–60 min`):** Empacotamento no fundo e leitura final.
+* **Execução Passo a Passo (Westergren Modificado a partir do EDTA):**
+  1. Sangue total em **EDTA** sem coágulos, em **temperatura ambiente ($18\text{–}25\text{ }^\circ\text{C}$)** (processar em até 4h da coleta em T.A. ou até 24h se refrigerado, aguardando voltar à T.A. antes de montar!). Homogeneizar 8–10x suaves.
+  2. **Diluição obrigatória `4 : 1`:** Pipetar **$1.600\text{ }\mu\text{L}$ ($1,6\text{ mL}$) de Sangue EDTA + $400\text{ }\mu\text{L}$ ($0,4\text{ mL}$) de Citrato de Sódio $3,8\%$ (ou Salina $\text{NaCl } 0,85\%\text{–}0,9\%$)** e homogeneizar suavemente sem formar bolhas *(se usar tubo primário de tampa preta próprio de VHS, ele já vem diluído 4:1 — não diluir novamente!)*.
+  3. Preencher a pipeta de Westergren ($200\text{ mm}$, Ø interno $2,55\text{ mm}$) exatamente até a marca **`0 mm`**, fixar **rigorosamente a $90^\circ$ na vertical** em estante nivelada isolada de centrífugas e ler em **exatos 60 minutos** do `0` até o topo das hemácias (**excluindo a camada esbranquiçada de leucócitos / *buffy coat***!).
+* **Valores de Referência (1ª Hora):** Crianças: até $10\text{ mm}$ | Homens $< 50\text{a}$: até $15\text{ mm}$ ($\ge 50\text{a}$: $\le \text{Idade}/2$) | Mulheres $< 50\text{a}$: até $20\text{ mm}$ ($\ge 50\text{a}$: $\le [\text{Idade}+10]/2$).
+* **Erros e Interferentes Críticos:**
+  * **Aceleram (Falso $\uparrow$):** Tubo inclinado (**apenas $3^\circ$ eleva o VHS em 30%!**), vibração de centrífuga na bancada, calor ($> 25\text{ }^\circ\text{C}$), anemia/hematócrito baixo, macrocitose e gravidez.
+  * **Retardam (Falso $\downarrow$):** Sangue velho ($> 4\text{h}$ fora da geladeira), sangue montado ainda frio, policitemia ($\text{Ht} > 55\%$), drepanócitos (falciforme), esferócitos e microcoágulos.
+  * *(Consulte todas as demais técnicas hematológicas manuais — Neubauer, Reticulócitos, Esfregaço/Colorações e Falcização — em [09_Manual_Passo_a_Passo_Tecnicas_de_Bancada.md](./09_Manual_Passo_a_Passo_Tecnicas_de_Bancada.md)).*
 
 ### B. Coagulação: TP (TAP / INR) e TTPa
 Na UBS, os dois maiores motivos de pedido são: **pré-operatório** (cirurgias eletivas, catarata, hérnia) e **monitoramento de Varfarina (Marevan)** via **INR (RNI)**.
