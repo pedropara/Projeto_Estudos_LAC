@@ -168,6 +168,30 @@ window.LAC_STUDY_DATA = {
       sector: "Técnicas Manuais",
       q: "Por que nos testes de Coombs Direto/Indireto e Pesquisa de D Fraco é obrigatório lavar as hemácias 3 a 4 vezes decantando totalmente a última salina?",
       a: "Porque quantidades mínimas (traços) de imunoglobulina IgG livre residual do soro/plasma neutralizam o reagente Soro de Coombs (Antiglobulina Humana), causando resultado FALSO NEGATIVO!"
+    },
+    {
+      id: "fc-29",
+      sector: "Imunologia / SUS",
+      q: "O que é o Efeito Gancho (Hook Effect) no teste rápido de Beta-hCG em cassete e como resolvê-lo na bancada?",
+      a: "Entre a 8ª e a 12ª semana de gestação (ou em mola hidatiforme / gemelaridade), níveis altíssimos de Beta-hCG (> 100.000 mUI/mL) saturam separadamente os anticorpos móveis e fixos do cassete, gerando linha fraca ou FALSO NEGATIVO! Conduta: diluir a urina/soro 1:10 em salina NaCl 0,9% e repetir em novo cassete."
+    },
+    {
+      id: "fc-30",
+      sector: "Urinálise",
+      q: "Como calcular a rotação exata (RPM) da centrífuga para atingir os 400 × g exigidos pela ABNT NBR 15268:2025 no EAS?",
+      a: "Usar a equação RCF = 1,118 × 10⁻⁵ × Raio (cm) × RPM² (ou isolando RPM = √[RCF / (0,00001118 × Raio)]). O raio é medido em centímetros do eixo central até o fundo do tubo inclinado na horizontal."
+    },
+    {
+      id: "fc-31",
+      sector: "Qualidade",
+      q: "O que a RDC ANVISA nº 978/2025 exige para reagentes abertos/soluções na bancada e para exames terceirizados ao laboratório de apoio?",
+      a: "Reagentes abertos, corantes e controles reconstituídos precisam de etiqueta com nome, lote, data de abertura/preparo, nova validade pós-abertura e rubrica (zero vencidos na área técnica!). Na terceirização, exige-se contrato formal, alvará/CEQ do apoio e identificação clara no laudo final de qual laboratório executou a análise."
+    },
+    {
+      id: "fc-32",
+      sector: "Hematologia",
+      q: "Como usar o Índice de Mentzer e o IPR (Índice de Produção Reticulocitária) na investigação de anemias?",
+      a: "Índice de Mentzer = VCM ÷ Hemácias (milhões/µL): na microcitose, < 13 sugere Traço Beta-Talassêmico e > 13 sugere Anemia Ferropriva. IPR = [Reticulócitos (%) × (Ht/45)] ÷ Fator de Maturação (1,0 a 2,5 conforme Ht): < 2,0 indica anemia hipoproliferativa e ≥ 2,0 indica resposta medular regenerativa (hemólise ou sangramento)."
     }
   ],
 
@@ -381,6 +405,36 @@ window.LAC_STUDY_DATA = {
       ],
       correct: 2,
       explanation: "TSI K/A (só fermenta glicose, rampa vermelha e fundo amarelo) + H2S positivo (preto) + gás + Urease NEGATIVA é o perfil clássico de Salmonella! (Proteus também produz H2S em K/A, mas tem Urease fortemente positiva em poucas horas; Shigella faz K/A SEM gás e SEM H2S; Pseudomonas faz K/K tudo vermelho)."
+    },
+    {
+      id: "case-15",
+      sector: "Imunologia / Pré-Natal",
+      title: "Caso 15 — Gestante Visível com Beta-hCG Rápido Negativo",
+      scenario: "Mulher de 28 anos procura a UBS com 10 semanas de amenorreia, náuseas e vômitos intensos, mamas túrgidas e útero palpavelmente aumentado além do esperado para a idade gestacional. A técnica realiza teste rápido imunocromatográfico de Beta-hCG na urina pura e obtém linha C nítida e linha T ausente (negativo).",
+      question: "Qual fenômeno explica esse falso-negativo e qual a conduta imediata na bancada?",
+      options: [
+        "Liberar como negativo definitivo, pois testes imunocromatográficos nunca falham após 6 semanas de atraso menstrual.",
+        "Efeito Gancho (Hook Effect) por excesso extremo de Beta-hCG (> 100.000 mUI/mL na 8ª–12ª semana, gestação gemelar ou mola hidatiforme), que satura separadamente os anticorpos móveis e fixos; diluir a urina/soro 1:10 em NaCl 0,9% e repetir em novo cassete (além de sugerir Beta-hCG quantitativo sérico).",
+        "Ferver a urina por 5 minutos para destruir interferentes e repetir no mesmo cassete já utilizado.",
+        "Pingar 1 gota de ácido acético 2% diretamente na janela de leitura do cassete."
+      ],
+      correct: 1,
+      explanation: "Clássico Efeito Gancho (Hook Effect)! Entre a 8ª e a 12ª semana — especialmente em gravidez gemelar ou doença trofoblástica gestacional (mola) — o excesso absurdo de Beta-hCG impede a formação do sanduíche antígeno-anticorpo no cassete. Ao diluir 1:10 em salina 0,9%, a concentração cai para a faixa ideal e a linha T fica fortemente positiva!"
+    },
+    {
+      id: "case-16",
+      sector: "Imunologia / Arboviroses",
+      title: "Caso 16 — Escolha do Exame de Dengue no 2º Dia de Febre",
+      scenario: "Paciente de 35 anos chega à UBS com febre alta de 39,2 °C iniciada ontem (D2 de sintomas), mialgia intensa e dor retro-orbitária. O médico solicitou 'Dengue IgM' e o teste rápido resultou NEGATIVO. O paciente quer ir embora tranquilizado achando que não tem dengue.",
+      question: "Qual é a análise técnica correta para orientar o médico e o paciente?",
+      options: [
+        "Confirmar exclusão definitiva de dengue, já que IgM é o marcador mais precoce desde o 1º dia de febre.",
+        "Explicar que antes do 6º dia de febre a sorologia IgM apresenta alta taxa de falso-negativo (janela sorológica)! O exame adequado entre D1 e D5 é o Antígeno NS1, acompanhado de hemograma seriado para monitorar queda de plaquetas e aumento do hematócrito.",
+        "Trocar o pedido por VDRL para descartar reação cruzada com sífilis.",
+        "Solicitar apenas Dengue IgG no 2º dia de sintomas para diagnosticar infecção aguda."
+      ],
+      correct: 1,
+      explanation: "D1 é sempre o primeiro dia de febre! Do 1º ao 5º dia (fase virêmica), deve-se pesquisar o Antígeno NS1. A sorologia IgM só deve ser solicitada a partir do 6º dia de sintomas (≥ D6); pedi-la no D2 leva a falsos-negativos perigosos e perda do acompanhamento de sinais de alarme (hemoconcentração e plaquetopenia)."
     }
   ]
 };
