@@ -185,6 +185,8 @@ body {
   color: var(--text);
   font-size: 0.9rem;
   inline-size: min(100%, 260px);
+  min-inline-size: 0;
+  flex: 1 1 auto;
 }
 
 /* Navegação Principal (Desktop no topo, Mobile fixa embaixo) */
@@ -267,6 +269,7 @@ body {
   padding: 1.25rem 1rem;
 }
 
+[hidden],
 .view-section[hidden] {
   display: none !important;
 }
@@ -436,7 +439,8 @@ body {
   border: 1px solid var(--border);
   cursor: zoom-in;
 }
-.md-body > p > img {
+.md-body > p > img,
+.md-body > p > picture > img {
   display: block;
   margin-block: 1rem;
 }
@@ -533,6 +537,12 @@ body {
   position: relative;
 }
 
+.atlas-photo-box picture {
+  inline-size: 100%;
+  block-size: 100%;
+  display: block;
+}
+
 .atlas-photo-box img {
   inline-size: 100%;
   block-size: 100%;
@@ -575,14 +585,269 @@ body {
 .badge-pat { background: rgb(217 119 6 / 0.16); color: var(--warn); }
 .badge-com { background: rgb(22 163 74 / 0.16); color: var(--ok); }
 
-/* Modo Treino Cego no Atlas */
-.blind-mode .atlas-secret {
-  filter: blur(7px);
+/* Modo Treino Cego no Atlas (oculta nomes, dicas, urgência, subcategoria e SVG anotado) */
+.blind-mode .atlas-secret,
+.blind-mode .atlas-meta-secret {
+  filter: blur(8px);
   user-select: none;
+  pointer-events: none;
   transition: filter 0.2s ease;
 }
-.blind-mode .atlas-card.revealed .atlas-secret {
+.blind-mode .atlas-card:not(.revealed) .atlas-svg-box {
+  position: relative;
+}
+.blind-mode .atlas-card:not(.revealed) .atlas-svg-box svg {
+  filter: blur(18px);
+  opacity: 0.25;
+  pointer-events: none;
+}
+.blind-mode .atlas-card:not(.revealed) .atlas-svg-box::after {
+  content: "Esquema oculto no modo cego";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 0.75rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--muted);
+  background: color-mix(in srgb, var(--surface-alt) 82%, transparent);
+}
+.blind-mode .atlas-card.revealed .atlas-secret,
+.blind-mode .atlas-card.revealed .atlas-meta-secret {
   filter: none;
+  user-select: auto;
+  pointer-events: auto;
+}
+
+/* Helpers de Cabeçalho, Busca e Seções */
+.header-search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex: 1 1 200px;
+  justify-content: flex-end;
+  max-inline-size: 360px;
+}
+
+.btn-kbd {
+  font-size: 0.76rem;
+  padding: 0.45rem 0.6rem;
+  white-space: nowrap;
+  color: var(--muted);
+}
+
+.sidebar-title {
+  font-size: 0.95rem;
+  margin: 0 0 0.6rem;
+  color: var(--muted);
+}
+
+.section-heading {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.section-subtitle {
+  margin: 0.2rem 0 0;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.toolbar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
+}
+
+.config-summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.pop-cfg-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.65rem;
+  margin-block: 0.65rem;
+}
+
+.atlas-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Sumário Rápido (TOC) */
+.toc-box {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 0.6rem;
+  padding: 0.6rem 0.9rem;
+  margin-block-end: 1.1rem;
+}
+
+.toc-box summary {
+  cursor: pointer;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.toc-list {
+  list-style: none;
+  margin: 0.6rem 0 0.2rem;
+  padding: 0;
+  display: grid;
+  gap: 0.2rem;
+}
+
+.toc-link {
+  display: block;
+  text-decoration: none;
+  color: var(--brand);
+  font-size: 0.85rem;
+  padding: 0.2rem 0.35rem;
+  border-radius: 0.35rem;
+}
+
+.toc-link:hover {
+  background: var(--surface);
+  text-decoration: underline;
+}
+
+.toc-item-h3 .toc-link {
+  padding-inline-start: 1.25rem;
+  font-size: 0.81rem;
+  color: var(--muted);
+}
+
+/* Blocos de Código e Listas Aninhadas */
+.md-body pre {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 0.6rem;
+  padding: 0.85rem 1rem;
+  overflow: auto;
+  font-size: 0.84rem;
+}
+
+.md-body pre code {
+  background: transparent;
+  padding: 0;
+  font-size: inherit;
+}
+
+.md-body ul ul, .md-body ol ul, .md-body ul ol, .md-body ol ol {
+  margin-block: 0.25rem;
+}
+
+/* Destaques de Busca (CSS Custom Highlight API + Fallback <mark>) */
+::highlight(search-results) {
+  background-color: #fde047;
+  color: #0f172a;
+  text-decoration: underline;
+}
+
+.search-hit {
+  background-color: #fde047;
+  color: #0f172a;
+  padding: 0 0.1rem;
+  border-radius: 0.2rem;
+  text-decoration: underline;
+}
+
+/* Modal de Busca Global */
+.search-dialog {
+  max-inline-size: min(94vw, 680px);
+}
+
+.modal-search-input {
+  inline-size: 100%;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--brand);
+  border-radius: 0.55rem;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.96rem;
+}
+
+.search-results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  max-block-size: 52svh;
+  overflow-y: auto;
+}
+
+.search-result-item {
+  inline-size: 100%;
+  text-align: start;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 0.55rem;
+  padding: 0.65rem 0.85rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.search-result-item:hover,
+.search-result-item:focus-visible {
+  border-color: var(--brand);
+  background: var(--surface-alt);
+}
+
+.search-result-head {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.search-result-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.search-result-snippet {
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+/* Quiz de Lâmina (Atlas) */
+.atlas-quiz-stage {
+  border-color: var(--brand);
+}
+
+.quiz-photo-frame {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 0.6rem;
+  margin-block: 0.85rem;
+}
+
+.quiz-photo-frame img {
+  max-inline-size: 100%;
+  max-block-size: 320px;
+  border-radius: 0.5rem;
+  cursor: zoom-in;
+}
+
+.quiz-svg-reveal {
+  max-inline-size: 300px;
+  margin: 0.75rem auto 0;
 }
 
 /* Flashcards & Simulados */
@@ -592,6 +857,50 @@ body {
   border-radius: 0.85rem;
   padding: 1.25rem;
   margin-block-end: 1rem;
+}
+
+.fc-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.fc-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.fc-counter {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.fc-nav-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.4rem;
+}
+
+.shortcut-hint {
+  margin: 1rem 0 0;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.shortcut-hint kbd {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 0.25rem;
+  padding: 0.08rem 0.35rem;
+  font-size: 0.75rem;
+  font-family: inherit;
 }
 
 .flashcard-stage {
@@ -645,11 +954,210 @@ body {
   background: rgb(220 38 38 / 0.14);
 }
 
+/* Timers Múltiplos de Bancada */
+.timer-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block-end: 0.75rem;
+}
+
+.timer-custom-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: end;
+}
+
+.timer-custom-row .form-field {
+  flex: 1 1 160px;
+}
+
+.active-timers-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  gap: 0.65rem;
+  margin-block-start: 0.85rem;
+}
+
+.timer-item {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 0.6rem;
+  padding: 0.65rem 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.timer-item.timer-done {
+  border-color: var(--danger);
+  background: rgb(220 38 38 / 0.1);
+}
+
+.timer-item-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.timer-readout {
+  font-variant-numeric: tabular-nums;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--brand);
+}
+
+.timer-item.timer-done .timer-readout {
+  color: var(--danger);
+}
+
+.timer-item progress {
+  inline-size: 100%;
+  block-size: 0.5rem;
+  accent-color: var(--brand);
+}
+
+.timer-item.timer-done progress {
+  accent-color: var(--danger);
+}
+
+.timer-item-actions {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.timer-item-actions .btn {
+  padding: 0.28rem 0.55rem;
+  font-size: 0.78rem;
+}
+
+/* Contador Diferencial Manual de Leucócitos (100 Células) */
+.wbc-controls-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  align-items: end;
+  margin-block-end: 0.75rem;
+}
+
+.wbc-controls-top .form-field {
+  flex: 1 1 260px;
+  max-inline-size: 380px;
+}
+
+.wbc-sound-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  cursor: pointer;
+  padding-block: 0.45rem;
+}
+
+.wbc-status-row {
+  font-size: 0.92rem;
+  margin-block-end: 0.35rem;
+}
+
+.wbc-progress {
+  inline-size: 100%;
+  block-size: 0.65rem;
+  accent-color: var(--brand);
+  margin-block-end: 0.85rem;
+}
+
+.wbc-pad-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 155px), 1fr));
+  gap: 0.5rem;
+}
+
+.wbc-btn {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 0.4rem;
+  text-align: start;
+  padding: 0.6rem 0.65rem;
+  background: var(--bg);
+}
+
+.wbc-btn:active {
+  transform: scale(0.98);
+  border-color: var(--brand);
+}
+
+.wbc-btn-alert {
+  border-color: rgb(220 38 38 / 0.4);
+}
+
+.wbc-btn-nrbc {
+  border-style: dashed;
+}
+
+.wbc-kbd {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 0.3rem;
+  padding: 0.08rem 0.38rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.wbc-name {
+  font-size: 0.82rem;
+  line-height: 1.2;
+}
+
+.wbc-val {
+  font-variant-numeric: tabular-nums;
+  font-size: 1.05rem;
+  color: var(--brand);
+}
+
+.wbc-btn-alert .wbc-val {
+  color: var(--danger);
+}
+
+/* Atalhos Rápidos no Modal Ctrl+K */
+.quick-access-heading {
+  margin: 0.15rem 0 0.45rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.quick-access-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+  gap: 0.45rem;
+  margin-block-end: 0.85rem;
+}
+
+.quick-access-btn {
+  justify-content: flex-start;
+  text-align: start;
+  font-size: 0.84rem;
+  padding: 0.55rem 0.75rem;
+  background: var(--surface-alt);
+}
+
 /* Calculadoras de Bancada */
 .calc-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
   gap: 1.1rem;
+}
+
+.calc-title {
+  margin-top: 0;
+  font-size: 1.05rem;
 }
 
 .form-row {
@@ -698,9 +1206,15 @@ dialog {
   overflow: auto;
 }
 
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
 dialog::backdrop {
   background-color: rgb(0 0 0 / 0.62);
   backdrop-filter: blur(2px);
+  overflow: hidden;
+  overscroll-behavior: contain;
 }
 
 .dialog-inner {

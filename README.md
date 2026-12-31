@@ -7,10 +7,11 @@
 ## Como Acessar no PC e no Celular
 
 1. **Pelo Celular ou Qualquer Computador (Online via GitHub Pages):**
-   * Acesse o link do **Portal Web Interativo** publicado no GitHub Pages do repositório (no celular, você pode tocar em *"Adicionar à Tela Inicial"* no navegador para abrir como aplicativo!).
-   * Sempre que você editar qualquer arquivo `.md` ou `POP` no GitHub, o workflow automático reconstrói e atualiza o site em menos de 1 minuto!
+   * Acesse o **Portal Web Interativo** publicado em: **https://pedropara.github.io/Projeto_Estudos_LAC/** (no celular, toque em *"Adicionar à Tela Inicial"* para instalar como **PWA offline**!).
+   * Recursos interativos integrados: **Busca Global (`Ctrl+K`) com Acesso Rápido de Bancada**, **Modo Treino Cego + Quiz de Lâmina**, **Contador Diferencial Manual de 100 Leucócitos (teclado ou toque)**, **Cronômetros Múltiplos com alerta sonoro**, **Flashcards/Simulados persistentes** e **9 Calculadoras Clínicas** (incluindo Martin/Hopkins 180 células, Sampson/NIH, CKD-EPI 2021, Schwartz, RAC, Mentzer/IPR e RPM ↔ RCF).
+   * Sempre que você editar qualquer arquivo `.md` ou `POP` no GitHub, o workflow automático valida o repositório, reconstrói o bundle e atualiza o site em menos de 1 minuto!
 2. **Offline na Bancada (Sem Internet):**
-   * Basta dar dois cliques em [index.html](./index.html) em qualquer computador com o repositório clonado/baixado. Se editar os arquivos `.md` localmente, rode `python scripts/build_bundle.py` para atualizar o pacote offline.
+   * Basta dar dois cliques em [index.html](./index.html) em qualquer computador com o repositório clonado/baixado. Se editar os arquivos `.md` localmente, rode `python scripts/build_bundle.py` para atualizar o pacote offline (e `python scripts/validate_project.py` para checar links, imagens e sintaxe).
 
 ---
 
@@ -47,10 +48,12 @@ Todos os POPs seguem o mesmo layout institucional padronizado e podem ter o cabe
 * [POP-URI-001](./POPs/POP-URI-001_Exame_de_Urina_Rotina_EAS_NBR15268.md) — Exame de Urina de Rotina (EAS) conforme **ABNT NBR 15268:2025**.
 * [POP-PAR-001](./POPs/POP-PAR-001_Exame_Parasitologico_de_Fezes_e_PSOF.md) — Exame Parasitológico de Fezes (Direto, HPJ, Faust, Rugai) e Sangue Oculto (FIT).
 * [POP-MIC-001](./POPs/POP-MIC-001_Urocultura_Gram_BAAR_e_Antibiograma_BrCAST.md) — Urocultura Quantitativa, Gram, Baciloscopia (BAAR) e Antibiograma (**BrCAST**).
+* [POP-IMU-001](./POPs/POP-IMU-001_Imunologia_Sorologia_VDRL_Testes_Rapidos_e_Imunohematologia.md) — Imunologia, Sorologias SUS, VDRL (Anti-Prozona), Testes Rápidos, Beta-hCG e Imuno-Hematologia (ABO/RhD/Coombs).
 
 ### Planilhas e Fichas de Registro de Bancada (`Fichas/`):
 * [FOR-QUA-001](./Fichas/FOR-QUA-001_Planilha_Mensal_Controle_de_Temperaturas.md) — Planilha Mensal de Controle Diário de Temperaturas e Umidade (Manhã / Tarde + Ação Corretiva).
 * [FOR-QUA-002](./Fichas/FOR-QUA-002_Registro_de_Ocorrencias_CIQ_e_Manutencao.md) — Registro de Tratativa de Desvios do Controle Interno (CIQ) e Manutenções de Equipamentos.
+* [FOR-QUA-003](./Fichas/FOR-QUA-003_Controle_de_Reagentes_Abertos_e_Remessa_Apoio.md) — Controle de Reagentes Abertos/Soluções Preparadas e Remessa ao Laboratório de Apoio / LACEN.
 * [FOR-POS-001](./Fichas/FOR-POS-001_Livro_Registro_de_Valores_Criticos_e_Recoletas.md) — Livro de Comunicação de Valores Críticos (Pânico) e Registro de Amostras Rejeitadas / Recoletas.
 
 ---

@@ -3,6 +3,8 @@ name: Build & Deploy Portal LAC to GitHub Pages
 on:
   push:
     branches: ["main"]
+  pull_request:
+    branches: ["main"]
   workflow_dispatch:
 
 permissions:
@@ -29,15 +31,29 @@ jobs:
       - name: Rebuild Markdown Bundle for Web Portal
         run: python scripts/build_bundle.py
 
+      - name: Validate Project Integrity
+        run: python scripts/validate_project.py
+
+      - name: Assemble clean static _site directory
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          cp index.html manifest.webmanifest sw.js _site/
+          cp *.md _site/
+          cp -r assets POPs Fichas _site/
+
       - name: Setup Pages
+        if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v5
 
       - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "."
+          path: "_site"
 
   deploy:
+    if: github.event_name != 'pull_request'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
